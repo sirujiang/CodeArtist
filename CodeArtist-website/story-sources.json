@@ -1,0 +1,77 @@
+[
+  {
+    "style": "barbie",
+    "reference": "D:\\Artist\\Art-skill\\CodeArtist_migration_archive_20261118_115614\\src\\artstyle\\profiles\\barbie\\reference.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\barbie_four_seasons.mp4"
+  },
+  {
+    "style": "garybunt",
+    "reference": "D:\\Artist\\Art-skill\\Gary Bunt-小狗晚餐广告\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\garybunt_four_seasons.mp4"
+  },
+  {
+    "style": "giorgiana",
+    "reference": "D:\\Artist\\Art-skill\\Catherine Cordasco-《柠檬树下》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\giorgiana_four_seasons.mp4"
+  },
+  {
+    "style": "gris",
+    "reference": "D:\\Artist\\Art-skill\\Conrad Roset ／ Nomada Studio-GRIS\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\gris_four_seasons.mp4"
+  },
+  {
+    "style": "jacaranda",
+    "reference": "D:\\Artist\\Art-skill\\Sergiu Georgina-《蓝花楹》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\jacaranda_four_seasons.mp4"
+  },
+  {
+    "style": "kandinsky",
+    "reference": "D:\\Artist\\Art-skill\\Wassily Kandinsky-《几个圆》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\kandinsky_four_seasons.mp4"
+  },
+  {
+    "style": "klee",
+    "reference": "D:\\Artist\\Art-skill\\Paul Klee-《哈马马特及其清真寺》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\klee_four_seasons.mp4"
+  },
+  {
+    "style": "lashley",
+    "reference": "D:\\Artist\\Art-skill\\Christine Lashley-红伞下的圣诞树\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\lashley_four_seasons.mp4"
+  },
+  {
+    "style": "lorn",
+    "reference": "D:\\Artist\\Art-skill\\Ferdinand Loen-《日落花园茶桌》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\lorn_four_seasons.mp4"
+  },
+  {
+    "style": "mondrian",
+    "reference": "D:\\Artist\\Art-skill\\Piet Mondrian-《画面IV：菱形构图》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\mondrian_four_seasons.mp4"
+  },
+  {
+    "style": "monet",
+    "reference": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\assets\\time-machine\\monet-bridge-cover-v2.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\monet_four_seasons.mp4"
+  },
+  {
+    "style": "nagaba",
+    "reference": "D:\\Artist\\Art-skill\\Yu Nagaba-《餐桌线描》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\nagaba_four_seasons.mp4"
+  },
+  {
+    "style": "riona",
+    "reference": "D:\\Artist\\Art-skill\\Riona Buthello-Riona Buthello\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\riona_four_seasons.mp4"
+  },
+  {
+    "style": "seurat",
+    "reference": "D:\\Artist\\Art-skill\\Georges Seurat-《大碗岛的星期日下午》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\seurat_four_seasons.mp4"
+  },
+  {
+    "style": "shinchan",
+    "reference": "D:\\Artist\\Art-skill\\臼井仪人-《蜡笔小新》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\CodeArtist-website\\FourSeasons_15_MP4_rerender_20261121\\shinchan_four_seasons.mp4"
+  }
+]

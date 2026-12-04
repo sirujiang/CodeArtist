@@ -1,0 +1,46 @@
+[
+  {
+    "name": "01_white",
+    "style": "gordonhunt",
+    "size": [
+      1600,
+      900
+    ],
+    "seed": 322,
+    "operations": 319,
+    "seconds": 1.51
+  },
+  {
+    "name": "02_teal",
+    "style": "gordonhunt",
+    "size": [
+      1600,
+      900
+    ],
+    "seed": 322,
+    "operations": 364,
+    "seconds": 1.46
+  },
+  {
+    "name": "03_lilac",
+    "style": "gordonhunt",
+    "size": [
+      1600,
+      900
+    ],
+    "seed": 322,
+    "operations": 946,
+    "seconds": 1.63
+  },
+  {
+    "name": "04_amber",
+    "style": "gordonhunt",
+    "size": [
+      1600,
+      900
+    ],
+    "seed": 322,
+    "operations": 384,
+    "seconds": 1.56
+  }
+]

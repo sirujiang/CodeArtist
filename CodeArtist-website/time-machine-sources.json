@@ -1,0 +1,68 @@
+[
+  {
+    "style": "gordonhunt",
+    "original": "D:\\Artist\\Art-skill\\Gordon Hunt-Gordon Hunt\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\01_gordonhunt_okinawa.mp4",
+    "image": "assets/time-machine/gordonhunt.jpg"
+  },
+  {
+    "style": "leger",
+    "original": "D:\\Artist\\Art-skill\\Fernand Léger-《形体的对比》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\02_leger_dinner.mp4",
+    "image": "assets/time-machine/leger.jpg"
+  },
+  {
+    "style": "stardew",
+    "original": "D:\\Artist\\Art-skill\\Stardew Valley-星露谷物语\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\03_stardew_pixel.mp4",
+    "image": "assets/time-machine/stardew.jpg"
+  },
+  {
+    "style": "almond",
+    "original": "D:\\Artist\\Art-skill\\Vincent van Gogh-《盛开的杏花》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\04_almond_almond_bedroom.mp4",
+    "image": "assets/time-machine/almond.jpg"
+  },
+  {
+    "style": "klimt",
+    "original": "D:\\Artist\\Art-skill\\Gustav Klimt-《吻》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\05_klimt_christmas.mp4",
+    "image": "assets/time-machine/klimt.jpg"
+  },
+  {
+    "style": "sunrise",
+    "original": "D:\\Artist\\Art-skill\\Claude Monet-《印象·日出》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\06_sunrise_bali_pool.mp4",
+    "image": "assets/time-machine/sunrise.jpg"
+  },
+  {
+    "style": "vangogh",
+    "original": "D:\\Artist\\Art-skill\\Vincent van Gogh-《星月夜》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\07_vangogh_forest.mp4",
+    "image": "assets/time-machine/vangogh.jpg"
+  },
+  {
+    "style": "cezanne",
+    "original": "D:\\Artist\\Art-skill\\Paul Cézanne-《苹果与报春花静物》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\08_cezanne_cake.mp4",
+    "image": "assets/time-machine/cezanne.jpg"
+  },
+  {
+    "style": "gris",
+    "original": "D:\\Artist\\Art-skill\\Conrad Roset ／ Nomada Studio-GRIS\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\09_gris_ocean.mp4",
+    "image": "assets/time-machine/gris.jpg"
+  },
+  {
+    "style": "monet",
+    "original": "D:\\Artist\\Art-skill\\Claude Monet-《睡莲池塘》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\10_monet_meadow.mp4",
+    "image": "assets/time-machine/monet.jpg"
+  },
+  {
+    "style": "klee",
+    "original": "D:\\Artist\\Art-skill\\Paul Klee-《哈马马特及其清真寺》\\原画.jpg",
+    "video": "D:\\Artist\\Art-skill\\video-skill\\demo\\CodeArtist_official_identity\\style_mp4\\11_klee_garden.mp4",
+    "image": "assets/time-machine/klee.jpg"
+  }
+]

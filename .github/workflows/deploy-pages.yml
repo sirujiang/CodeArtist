@@ -1,0 +1,64 @@
+name: Deploy website to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          lfs: false
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        # The repository Pages source is configured as GitHub Actions.
+
+      - name: Prepare website files
+        shell: bash
+        run: |
+          mkdir -p _site
+          cp -a CodeArtist-website/. _site/
+          find _site -type f \( -name '*.mp4' -o -name '*.zip' \) -delete
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          root = Path("_site")
+          media = "https://media.githubusercontent.com/media/sirujiang/CodeArtist/main/CodeArtist-website/"
+          pattern = re.compile(r"""(?P<q>["'])(?P<path>(?:assets/|FourSeasons_[^"']+/)[^"']+\.mp4)(?P=q)""")
+
+          for path in root.rglob("*"):
+              if path.suffix.lower() not in {".html", ".js"}:
+                  continue
+              text = path.read_text(encoding="utf-8")
+              text = pattern.sub(lambda m: f'{m.group("q")}{media}{m.group("path")}{m.group("q")}', text)
+              path.write_text(text, encoding="utf-8")
+
+          (root / ".nojekyll").touch()
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

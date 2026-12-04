@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_white",
+    "size": [
+      1600,
+      900
+    ],
+    "style": "gordonhunt",
+    "seconds": 1.63
+  },
+  {
+    "name": "02_teal",
+    "size": [
+      1600,
+      900
+    ],
+    "style": "gordonhunt",
+    "seconds": 1.65
+  },
+  {
+    "name": "03_lilac",
+    "size": [
+      1600,
+      900
+    ],
+    "style": "gordonhunt",
+    "seconds": 1.55
+  },
+  {
+    "name": "04_amber",
+    "size": [
+      1600,
+      900
+    ],
+    "style": "gordonhunt",
+    "seconds": 1.12
+  }
+]
