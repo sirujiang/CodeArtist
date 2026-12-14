@@ -8,3 +8,21 @@
 
 /* Exact approved cover, shown uncropped with no overlaid copy. */
 .brand-cover{background:#080808;color:#fff}.brand-cover>img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}.brand-cover-actions{text-align:center;padding:26px 20px 32px}.brand-cover-actions a{display:inline-block;color:#fff;border:1px solid #ffffff80;padding:12px 26px;text-decoration:none;font:13px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}.brand-cover-actions a:hover{background:#301C35}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Featured film */
+.spotlight{display:grid;grid-template-columns:60% 1fr;align-items:center;background:linear-gradient(115deg,#14141e,#211823);margin:2vw 5% 0}
+.short-poster{display:block;position:relative;padding:0;background:#111;width:100%;aspect-ratio:16/9}
+.short-poster img{width:100%;height:100%;object-fit:cover}
+.short-poster .play-icon{width:58px;height:58px;left:5%;bottom:8%;background:#110d1a99}
+.short-poster:hover .play-icon{background:#301c35}
+.short-copy{padding:clamp(28px,3.4vw,80px)}
+.short-copy .eyebrow{font-size:clamp(11px,.9vw,15px);letter-spacing:1.8px;color:#efd1a1;margin-bottom:1.2em}
+.short-copy h2{font:normal clamp(40px,4.6vw,94px)/1.05 var(--serif);letter-spacing:-.04em;margin-bottom:.35em}
+.short-copy h2+p{font:normal clamp(17px,1.42vw,27px)/1.44 var(--serif);max-width:33em}
+@media(max-width:1050px){.spotlight{grid-template-columns:1fr;margin:16px 6% 0}.short-copy{padding:32px 7% 38px}.short-poster .play-icon{width:44px;height:44px}}
+
+.versions{display:flex;gap:20px;margin:24px 0 22px}
+.versions button{background:none;padding:0 0 5px;font:14px var(--sans);color:#c1b4c3;border-bottom:1px solid transparent}
+.versions button[aria-pressed=true]{color:#ffda9c;border-color:currentColor}
+.versions button:hover{color:white}
+@media(max-width:1280px){.versions{gap:12px}.versions button{font-size:12px}.short-copy{padding:26px}}

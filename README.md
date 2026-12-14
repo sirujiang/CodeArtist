@@ -19,6 +19,17 @@ CodeArtist turns artistic styles into **reusable, transferable, and improvable p
 
 <br><br>
 
+<p align="center"><img src="assets/readme/title-lantern.svg" alt="The Lantern" width="420"></p>
+<p align="center"><strong>A short film by GPT-6.3 Astra with CodeArtist</strong><br>
+Lashley style · 22 seconds · 528 frames</p>
+
+<p align="center">
+  <a href="https://sirujiang.github.io/CodeArtist/#watch-the-lantern"><img src="CodeArtist-website/assets/shorts/the-lantern.jpg" alt="Watch The Lantern — a pelican shares his lantern with a rabbit on a snowy street" width="85%"></a>
+</p>
+<p align="center"><a href="https://sirujiang.github.io/CodeArtist/#watch-the-lantern"><strong>▶ Watch The Lantern</strong></a></p>
+
+<br><br>
+
 <p align="center"><img src="assets/readme/title-seasons.svg" alt="The Seasons" width="420"></p>
 <p align="center"><strong>15 artistic styles across 4 seasons.</strong></p>
 

@@ -24,8 +24,49 @@ const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#m
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');menu.textContent=open?'CLOSE':'MENU';nav.classList.toggle('open',open);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu.click();menu.focus();}});
 if(page==='home'){
- const hero=series.find(s=>s.id==='time-machine');
- main.innerHTML=`<section class="brand-cover" aria-label="CodeArtist"><h1 class="sr-only">CodeArtist — Executable Programs as Transferable Art</h1>${img('assets/codeartist-cover.png','CodeArtist — pelican artwork, woven fabric and painterly textures','',false)}<div class="brand-cover-actions"><a class="button" href="series.html">Discover the collections</a></div></section><section class="collection-intro"><p class="eyebrow">THE WORLD OF CODEARTIST</p><h2>A shared imagination.<br>A world of expressions.</h2><p>Artistic styles written as programs, carried across scenes.<br>Discover the films, from the first frame to the last.</p></section>${cards()}<section class="feature">${img(series[1].cover,'A pelican riding through a painted still life','feature-art')}<div class="feature-copy"><p class="eyebrow">CAN CODE CARRY ARTISTIC STYLE?</p><h2>Executable Programs<br>as Transferable Art</h2><p>CodeArtist represents artistic styles as reusable, transferable, and improvable programs, separating palette, brushwork, and texture from scene content and motion.</p><a class="button solid" href="https://arxiv.org/abs/2611.38908" target="_blank" rel="noopener">Read the paper</a></div></section>`;
+ const short = {
+   title: 'The Lantern',
+   image: 'assets/shorts/the-lantern.jpg',
+   video: 'assets/shorts/the-lantern.mp4'
+ };
+ const versions = [
+   {...short, model:'GPT-6.3 Astra'},
+   {title:short.title, model:'DeepSeek V4.1 Flash', image:'assets/shorts/the-lantern-flash.jpg', video:'assets/shorts/the-lantern-flash.mp4'}
+ ];
+ const spotlight = `
+   <section class="spotlight" id="the-lantern" aria-labelledby="short-title">
+     <button class="short-poster" aria-label="Play The Lantern">
+       ${img(short.image,'A pelican and a rabbit share a light on a snowy street','',false)}
+       ${playIcon}
+     </button>
+     <div class="short-copy">
+       <p class="eyebrow">Featured short &nbsp; / &nbsp; CodeArtist</p>
+       <h2 id="short-title">${short.title}</h2>
+       <p>On Christmas Eve, a pelican stops to light a little rabbit’s lantern. Then the wind picks up.</p>
+       <div class="versions" role="group" aria-label="Choose the model">
+         ${versions.map((v,i)=>`<button type="button" aria-pressed="${!i}">${v.model}</button>`).join('')}
+       </div>
+       <button class="button" id="play-short">Watch the film</button>
+     </div>
+   </section>`;
+ main.innerHTML=`<section class="brand-cover" aria-label="CodeArtist"><h1 class="sr-only">CodeArtist — Executable Programs as Transferable Art</h1>${img('assets/codeartist-cover.png','CodeArtist — pelican artwork, woven fabric and painterly textures','',false)}<div class="brand-cover-actions"><a class="button" href="series.html">Discover the collections</a></div></section>${spotlight}<section class="collection-intro"><p class="eyebrow">THE WORLD OF CODEARTIST</p><h2>A shared imagination.<br>A world of expressions.</h2><p>Artistic styles written as programs, carried across scenes.<br>Discover the films, from the first frame to the last.</p></section>${cards()}<section class="feature">${img(series[1].cover,'A pelican riding through a painted still life','feature-art')}<div class="feature-copy"><p class="eyebrow">CAN CODE CARRY ARTISTIC STYLE?</p><h2>Executable Programs<br>as Transferable Art</h2><p>CodeArtist represents artistic styles as reusable, transferable, and improvable programs, separating palette, brushwork, and texture from scene content and motion.</p><a class="button solid" href="https://arxiv.org/abs/2611.38908" target="_blank" rel="noopener">Read the paper</a></div></section>`;
+ const section = document.querySelector('.spotlight');
+ let selected=versions[0];
+ const switches=section.querySelectorAll('.versions button');
+ switches.forEach((button,i)=>button.addEventListener('click',()=>{
+   selected=versions[i];
+   switches.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+   section.querySelector('.short-poster img').src=selected.image;
+   section.querySelector('.short-poster').setAttribute('aria-label','Play The Lantern by '+selected.model);
+ }));
+ const playShort=()=>showFilm({title:selected.model+' · CodeArtist · Lashley'},selected);
+ section.querySelectorAll('#play-short,.short-poster').forEach(button=>button.addEventListener('click',playShort));
+ if(location.hash==='#watch-the-lantern'){
+   section.querySelector('#play-short').focus({preventScroll:true});
+   section.scrollIntoView({block:'center',behavior:'instant'});
+   playShort();
+   history.replaceState(null,'','#the-lantern');
+ }
 }else if(page==='series'){
  main.innerHTML='<section class="overview"><p class="eyebrow">CODEARTIST</p><h1>The Collections</h1><p>Explore four series of program-generated films.</p></section>'+cards();
 }else{
