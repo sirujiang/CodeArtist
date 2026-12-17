@@ -1,0 +1,136 @@
+{
+  "id": "riona",
+  "backend": "native_extension",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "opacity",
+      "coverage",
+      "softness"
+    ],
+    "fill": [
+      "opacity",
+      "coverage",
+      "softness",
+      "lettering"
+    ],
+    "ellipse": [
+      "opacity",
+      "coverage",
+      "softness",
+      "lettering"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "cream",
+    "ink": "dark",
+    "primary": "aqua",
+    "secondary": "cream",
+    "accent": "haze"
+  },
+  "capabilities": {
+    "brush": "original_media implementation_primitives",
+    "color": "native_palette_families",
+    "edge": "native_brush_owned",
+    "form_language": "rounded_oil",
+    "option_semantics": {
+      "opacity": "0..1 whole native operation opacity; default 1",
+      "coverage": "0..8 native dab coverage; default 1.25",
+      "softness": "0..0.1 normalized mass edge softness; default derived from local geometry"
+    }
+  },
+  "native_style": {
+    "version": "riona-3.0-oil-circle-brush",
+    "palette": {
+      "teal": "#256d80",
+      "bluegreen": "#53929e",
+      "aqua": "#8ac2c0",
+      "mist": "#bad6c8",
+      "cream": "#efe6a6",
+      "gold": "#f6be48",
+      "orange": "#f28a4c",
+      "coral": "#d46452",
+      "wine": "#582640",
+      "dark": "#1f1b28",
+      "plum": "#34263f",
+      "asphalt": "#44333d",
+      "amber": "#f5a23a",
+      "ivory": "#fff2a8",
+      "red": "#e02229",
+      "ruby": "#9c1826",
+      "cyan": "#36afc9",
+      "green": "#189652",
+      "road": "#2c2838",
+      "rail": "#89989e",
+      "sun": "#ffe8a6",
+      "haze": "#9c8295",
+      "sky_dusk": "#5e8fa4",
+      "water_deep": "#1f6a82",
+      "leaf_light": "#4ea876",
+      "leaf_dark": "#1a5c48",
+      "sand_warm": "#9e7e78",
+      "wall_dusk": "#6e4e6e",
+      "feather_shade": "#c8cec8",
+      "berry_plum": "#78385c"
+    },
+    "wash": {
+      "warp": 0.022,
+      "bloom": 0.026,
+      "pigment_variation": 0.045
+    },
+    "bokeh": {
+      "halo": 0.22,
+      "rim": 0.3
+    },
+    "canvas": {
+      "period": 3.6,
+      "relief": 1.45,
+      "grain": 0.65
+    },
+    "oil_dab": {
+      "opacity": 0.94,
+      "edge_softness": 0.042,
+      "bristle_relief": 0.085,
+      "pigment_load": 0.11,
+      "rim": 0.26
+    },
+    "object_brush": {
+      "mode": "classic_dabs",
+      "radius_scale": 1.2,
+      "opacity": 0.72,
+      "edge_softness": 0.033,
+      "bristle_relief": 0.1,
+      "pigment_load": 0.15,
+      "rim": 0.35
+    }
+  },
+  "quality_status": "native_migration_candidate; visual fidelity requires review",
+  "implementation": "riona",
+  "pigment_format": "hex",
+  "typography": {
+    "options": {
+      "lettering": true
+    },
+    "minimum_height_pixels": 18,
+    "description": "Native oil deposition with local stroke-width-limited dabs and connected underpainting",
+    "embedding": {
+      "grain": 3,
+      "mottle": 9,
+      "stroke_length": 18,
+      "edge_softness": 0.18,
+      "coverage": 0.98,
+      "core_native_factor": 0.45,
+      "substrate_strength": 0.2
+    }
+  }
+}

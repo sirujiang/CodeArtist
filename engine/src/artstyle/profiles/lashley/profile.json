@@ -1,0 +1,322 @@
+{
+  "id": "lashley",
+  "implementation": "lashley",
+  "backend": "reference_oil",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "footprint",
+  "pressure": "unsupported",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "angle",
+      "length",
+      "coverage",
+      "opacity",
+      "luminous",
+      "material",
+      "illumination",
+      "spacing",
+      "lettering_glow",
+      "light_density"
+    ],
+    "fill": [
+      "angle",
+      "length",
+      "coverage",
+      "opacity",
+      "luminous",
+      "material",
+      "illumination",
+      "spacing",
+      "lettering_glow",
+      "light_density"
+    ],
+    "ellipse": [
+      "angle",
+      "length",
+      "coverage",
+      "opacity",
+      "luminous",
+      "material",
+      "illumination",
+      "spacing",
+      "lettering_glow",
+      "light_density"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "sky",
+    "ink": "shadow",
+    "primary": "sky",
+    "secondary": "tree",
+    "accent": "light"
+  },
+  "native_style": {
+    "version": "lashley-2.2-lit-foliage",
+    "palette": {
+      "sky": "#6b82be",
+      "shadow": "#2c3652",
+      "tree": "#3d524c",
+      "light": "#e4d496",
+      "red": "#9c2c3d",
+      "snow": "#7a89ac",
+      "window": "#c8b482",
+      "light_core": "#fff9df",
+      "red_lit": "#b0644a",
+      "red_mid": "#8f4842",
+      "red_shade": "#58353d",
+      "rib": "#332630",
+      "rib_light": "#c88f6c",
+      "red_rose": "#9c5e66",
+      "red_copper": "#ad6545",
+      "night_indigo": "#1f273d",
+      "evergreen": "#2a423e",
+      "gold_light": "#f5de8a",
+      "warm_amber": "#e8a85a",
+      "sky_light": "#8ba0d4",
+      "sky_deep": "#4b5c94",
+      "water_mid": "#3e527a",
+      "water_glint": "#7a90b8",
+      "foliage_lit": "#5e8274",
+      "pine_deep": "#253c3c",
+      "stone_warm": "#78686c",
+      "cobble_dark": "#3d3848",
+      "plaster_cream": "#c8b498",
+      "brick_warm": "#9e5b54",
+      "ivory_warm": "#efe4c8",
+      "feather_cool": "#b4bcd4",
+      "berry_deep": "#78293d",
+      "plum_soft": "#6e5478",
+      "lemon_glow": "#e8cf7a",
+      "peach_warm": "#d48c64"
+    },
+    "native_color_families": {
+      "sky": [
+        "#687fb9",
+        "#748bc4",
+        "#7e92cb",
+        "#6278b2",
+        "#838ec7",
+        "#5b71ab"
+      ],
+      "shadow": [
+        "#26304a",
+        "#303b58",
+        "#394565",
+        "#434d6e",
+        "#484668",
+        "#2d3d5c",
+        "#3c4a6b",
+        "#545f80",
+        "#222a42"
+      ],
+      "night_indigo": [
+        "#1b2236",
+        "#222b42",
+        "#29334e",
+        "#2f3754",
+        "#252842",
+        "#181f30"
+      ],
+      "evergreen": [
+        "#233936",
+        "#2c4641",
+        "#36534b",
+        "#293f44",
+        "#3f5c4e"
+      ],
+      "gold_light": [
+        "#f2d87e",
+        "#fae69b",
+        "#e8c668",
+        "#fff0b3",
+        "#dfba5c"
+      ],
+      "warm_amber": [
+        "#e0984c",
+        "#eca95c",
+        "#d48342",
+        "#f4be72",
+        "#c6743c"
+      ],
+      "tree": [
+        "#394b47",
+        "#4b5e54",
+        "#5e705e",
+        "#7c8768",
+        "#969872",
+        "#526359",
+        "#334446",
+        "#7f8c66"
+      ],
+      "light": [
+        "#bcb797",
+        "#cfc9a3",
+        "#d1c686",
+        "#bd965b",
+        "#c6b984",
+        "#b6ac7e",
+        "#ede4b9",
+        "#decb98",
+        "#c3a36b",
+        "#b6a474",
+        "#c9ad74",
+        "#bdb57e",
+        "#eeda81",
+        "#f7efad",
+        "#e1d9a4",
+        "#f7f3ca",
+        "#e4d07e",
+        "#e0d29d",
+        "#bdac7b",
+        "#ecdba4",
+        "#f1e39a",
+        "#dfc879",
+        "#d5bb7b",
+        "#ccba80",
+        "#fff4c9",
+        "#fff2b0",
+        "#f7e78f",
+        "#f9ebae"
+      ],
+      "red": [
+        "#8f293b",
+        "#b43740",
+        "#cc4645",
+        "#e56856",
+        "#f58a69"
+      ],
+      "snow": [
+        "#6d7c9a",
+        "#8b93af",
+        "#b1acc0",
+        "#c6c4cc",
+        "#a7abb9"
+      ],
+      "window": [
+        "#b3a276",
+        "#bcb69b",
+        "#d9ca98",
+        "#7f7f7b",
+        "#e6d69d"
+      ],
+      "light_core": [
+        "#fff9dd",
+        "#fff5bd",
+        "#fff0a6",
+        "#f6e99d",
+        "#ffe4a0"
+      ],
+      "red_lit": [
+        "#a45f47",
+        "#b66b4b",
+        "#bf7754",
+        "#c38b63",
+        "#ac6151",
+        "#cf996c"
+      ],
+      "red_mid": [
+        "#8f4840",
+        "#a85442",
+        "#9c564e",
+        "#b36449",
+        "#89514e",
+        "#ad7056"
+      ],
+      "red_shade": [
+        "#633c40",
+        "#79434a",
+        "#854e50",
+        "#714448",
+        "#92594f"
+      ],
+      "rib": [
+        "#2e222c",
+        "#382932",
+        "#423038",
+        "#271e28",
+        "#3b2d3b"
+      ],
+      "rib_light": [
+        "#c58b69",
+        "#d3a277",
+        "#b9826b"
+      ],
+      "red_rose": [
+        "#985c62",
+        "#ad6c6c",
+        "#85505d",
+        "#b57971"
+      ],
+      "red_copper": [
+        "#a45f42",
+        "#be784b",
+        "#d18b56",
+        "#ac6b49"
+      ]
+    },
+    "glow": {
+      "layers": [
+        [
+          4,
+          0.24
+        ],
+        [
+          13,
+          0.17
+        ],
+        [
+          32,
+          0.07
+        ]
+      ],
+      "tint": [
+        1,
+        0.85,
+        0.47
+      ],
+      "core_fraction": 0.28
+    },
+    "ground": "#788cc5"
+  },
+  "quality_status": "native_migration_candidate; visual fidelity requires review",
+  "capabilities": {
+    "detail_enrichment": {
+      "provider": "artstyle.media.lashley.details",
+      "reference_features": [
+        "loaded yellow light marks",
+        "three-scale warm glow",
+        "bright irregular bristle cores"
+      ],
+      "parameters": [
+        "bounds",
+        "density",
+        "protected_regions"
+      ],
+      "status": "visual review candidate"
+    }
+  },
+  "typography": {
+    "options": {
+      "lettering_glow": 0.32
+    },
+    "minimum_height_pixels": 18,
+    "description": "Native fine loaded pigment clipped to weighted font contours, with softly accumulated warm glow and preserved counters.",
+    "embedding": {
+      "grain": 5,
+      "mottle": 12,
+      "stroke_length": 13,
+      "edge_softness": 0.13,
+      "coverage": 0.97,
+      "core_native_factor": 0.5,
+      "substrate_strength": 0.2
+    }
+  }
+}

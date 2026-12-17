@@ -1,0 +1,360 @@
+{
+  "id": "gordonhunt",
+  "name": "Gordon Hunt-Gordon Hunt",
+  "backend": "loaded_dabs",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "brush",
+      "coverage",
+      "angle",
+      "width",
+      "length",
+      "alpha",
+      "sparkles",
+      "count",
+      "mark_size",
+      "shoulder",
+      "phase",
+      "daytime"
+    ],
+    "fill": [
+      "brush",
+      "coverage",
+      "angle",
+      "width",
+      "length",
+      "alpha",
+      "sparkles",
+      "count",
+      "mark_size",
+      "shoulder",
+      "phase",
+      "daytime",
+      "surface",
+      "horizon",
+      "edge_control",
+      "clouds"
+    ],
+    "ellipse": [
+      "brush",
+      "coverage",
+      "angle",
+      "width",
+      "length",
+      "alpha",
+      "sparkles",
+      "count",
+      "mark_size",
+      "shoulder",
+      "phase",
+      "daytime",
+      "surface",
+      "horizon",
+      "edge_control",
+      "clouds"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "ground",
+    "ink": "dark",
+    "primary": "blue",
+    "secondary": "cyan",
+    "accent": "orange"
+  },
+  "capabilities": {
+    "brush": "native_asymmetric_loaded_dabs",
+    "reflection": "native_clustered_painted_sparkles",
+    "lighting": "native_palette_day_cycle",
+    "detail_enrichment": {
+      "provider": "artstyle.profiles.gordonhunt.details",
+      "scope": "reference-specific motifs and native surface marks; subject-independent region input",
+      "reference_features": [
+        "broken water marks",
+        "clustered reflected light"
+      ]
+    }
+  },
+  "native_style": {
+    "version": "hunt-reference-1.1-loaded-dabs",
+    "palette": {
+      "ground": [
+        23,
+        55,
+        66
+      ],
+      "navy": [
+        23,
+        52,
+        73
+      ],
+      "dark": [
+        20,
+        43,
+        54
+      ],
+      "blueDark": [
+        41,
+        85,
+        117
+      ],
+      "blue": [
+        66,
+        138,
+        179
+      ],
+      "water": [
+        85,
+        203,
+        210
+      ],
+      "cyan": [
+        105,
+        224,
+        223
+      ],
+      "turquoise": [
+        55,
+        185,
+        197
+      ],
+      "paleCyan": [
+        165,
+        238,
+        228
+      ],
+      "white": [
+        237,
+        249,
+        232
+      ],
+      "mint": [
+        187,
+        232,
+        173
+      ],
+      "lime": [
+        157,
+        204,
+        122
+      ],
+      "green": [
+        40,
+        94,
+        81
+      ],
+      "leaf": [
+        67,
+        130,
+        101
+      ],
+      "deepGreen": [
+        29,
+        68,
+        62
+      ],
+      "sand": [
+        210,
+        223,
+        188
+      ],
+      "sandShade": [
+        136,
+        188,
+        177
+      ],
+      "sky": [
+        154,
+        222,
+        224
+      ],
+      "wood": [
+        41,
+        70,
+        76
+      ],
+      "woodLight": [
+        74,
+        114,
+        114
+      ],
+      "glass": [
+        137,
+        205,
+        211
+      ],
+      "orange": [
+        237,
+        151,
+        42
+      ],
+      "orangeDark": [
+        199,
+        101,
+        36
+      ],
+      "orangeLight": [
+        250,
+        195,
+        91
+      ],
+      "cream": [
+        243,
+        227,
+        175
+      ],
+      "redRoof": [
+        167,
+        93,
+        70
+      ],
+      "lightBlue": [
+        104,
+        188,
+        212
+      ],
+      "pink": [
+        242,
+        138,
+        178
+      ],
+      "purple": [
+        168,
+        124,
+        216
+      ],
+      "yellow": [
+        249,
+        216,
+        106
+      ],
+      "postRed": [
+        192,
+        53,
+        43
+      ],
+      "postShade": [
+        133,
+        39,
+        36
+      ],
+      "canvas": [
+        218,
+        203,
+        164
+      ]
+    },
+    "families": {
+      "sky": [
+        "sky",
+        "paleCyan",
+        "cyan"
+      ],
+      "water": [
+        "water",
+        "turquoise",
+        "cyan",
+        "lightBlue",
+        "paleCyan"
+      ],
+      "blue": [
+        "blue",
+        "blueDark",
+        "water"
+      ],
+      "green": [
+        "green",
+        "deepGreen",
+        "leaf"
+      ],
+      "navy": [
+        "navy",
+        "dark",
+        "blueDark"
+      ],
+      "wood": [
+        "wood",
+        "dark",
+        "blueDark"
+      ],
+      "sand": [
+        "sand",
+        "sandShade",
+        "paleCyan"
+      ],
+      "orange": [
+        "orange",
+        "orangeLight",
+        "orangeDark"
+      ],
+      "glass": [
+        "glass",
+        "paleCyan",
+        "blue"
+      ],
+      "leaf": [
+        "leaf",
+        "green",
+        "lime"
+      ]
+    },
+    "brushes": {
+      "water": [
+        12,
+        9
+      ],
+      "mass": [
+        17,
+        12
+      ],
+      "fine": [
+        6,
+        4
+      ],
+      "shade": [
+        18,
+        10
+      ]
+    },
+    "notes": "User-approved case. Reference-specific dark negative spaces, clustered broken cyan marks and small white reflection dabs. Not a full model of the artist. Subject geometry stays in 二创.py. No reference pixels pasted, no blur/glow, no final mosaic filter. Five Python files including __init__, plus style.json. Dependencies Pillow/numpy."
+  },
+  "quality_status": "native_media implementation_migrated; procedural_reference_interpretation",
+  "limitations": [
+    "Procedural interpretation, not physical oil simulation."
+  ],
+  "identity_materials": {
+    "case": "blueDark",
+    "rim": "paleCyan",
+    "face": "navy",
+    "accent": "orangeLight",
+    "light": "white",
+    "ink": "dark",
+    "logo": "paleCyan",
+    "shape": "rounded_square"
+  },
+  "implementation": "gordonhunt",
+  "pigment_format": "rgb",
+  "author": "Gordon Hunt",
+  "work": "Gordon Hunt",
+  "typography": {
+    "embedding": {
+      "grain": 5,
+      "mottle": 10,
+      "stroke_length": 6,
+      "edge_softness": 0.12,
+      "coverage": 0.98,
+      "core_native_factor": 0.5,
+      "substrate_strength": 0.2
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema": "artstyle.appearance-policy.v1",
+  "groups": {
+    "sky": [
+      "paper",
+      "paleblue",
+      "lavender"
+    ],
+    "water": [
+      "blue",
+      "teal",
+      "dark"
+    ],
+    "vegetation": [
+      "green",
+      "deepgreen",
+      "leaflight",
+      "sage"
+    ],
+    "ground": [
+      "brown",
+      "ochre",
+      "wooddark"
+    ],
+    "architecture": [
+      "paper",
+      "wall_ref_mid",
+      "cream",
+      "terracotta",
+      "dark",
+      "reddeep"
+    ],
+    "character": [
+      "white",
+      "warmwhite",
+      "coolgrey",
+      "midcloth"
+    ],
+    "cloth": [
+      "red",
+      "reddeep",
+      "rose",
+      "pinklight",
+      "blue",
+      "coolcloth",
+      "litcloth"
+    ],
+    "metal": [
+      "dark",
+      "metalblue",
+      "metallight",
+      "coolgrey"
+    ],
+    "food": [
+      "fruitmid",
+      "fruitlight",
+      "yellow",
+      "orange",
+      "tomato",
+      "breadmid"
+    ],
+    "glass": [
+      "potmid",
+      "potlight",
+      "paleblue"
+    ],
+    "graphic": [
+      "dark",
+      "white",
+      "warmwhite"
+    ],
+    "light": [
+      "golden",
+      "white"
+    ]
+  },
+  "default_group": "architecture",
+  "highlight_strength": 0.12,
+  "specular_strength": 0.22,
+  "objects": {
+    "octopus": [
+      "red",
+      "reddeep",
+      "rose",
+      "blue",
+      "coolcloth",
+      "litcloth"
+    ],
+    "crab": [
+      "red",
+      "reddeep",
+      "rose",
+      "blue",
+      "coolcloth",
+      "litcloth"
+    ],
+    "grapes": [
+      "violetgrey",
+      "lavender",
+      "navy"
+    ],
+    "wall": [
+      "wall_ref_shadow",
+      "wall_ref_mid",
+      "wall_ref_light"
+    ],
+    "tablecloth": [
+      "coolcloth",
+      "midcloth",
+      "litcloth"
+    ]
+  },
+  "part_roles": {
+    "outline": "contour",
+    "rim": "highlight",
+    "inner": "shadow",
+    "crease": "shadow"
+  },
+  "selection": {
+    "mode": "semantic_group",
+    "semantic_penalty": 0.0,
+    "lightness_weight": 0.85,
+    "chroma_weight": 1.0,
+    "hue_weight": 1.0,
+    "native_name_first": true,
+    "surfaces": {
+      "character": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "cloth": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "food": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "graphic": {
+        "mode": "semantic_group"
+      },
+      "light": {
+        "mode": "semantic_group"
+      }
+    },
+    "roles": {
+      "contour": {
+        "mode": "semantic_group"
+      },
+      "eye": {
+        "mode": "semantic_group"
+      },
+      "text": {
+        "mode": "semantic_group"
+      }
+    },
+    "tonal_limits": {
+      "shadow": {
+        "max_quantile": 0.4
+      },
+      "contour": {
+        "max_quantile": 0.4
+      },
+      "eye": {
+        "max_quantile": 0.4
+      },
+      "highlight": {
+        "min_quantile": 0.6
+      }
+    }
+  }
+}

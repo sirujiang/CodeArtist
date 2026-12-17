@@ -1,0 +1,131 @@
+{
+  "id": "garo",
+  "implementation": "garo",
+  "backend": "migrated_native",
+  "state_model": "ordered_native_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "operations": [
+    "fill",
+    "stroke",
+    "ellipse",
+    "lettering"
+  ],
+  "option_keys": {
+    "fill": [
+      "outline_width"
+    ],
+    "stroke": [],
+    "ellipse": [
+      "outline_width"
+    ],
+    "lettering": [
+      "japanese",
+      "outline",
+      "tilt",
+      "distort"
+    ]
+  },
+  "defaults": {},
+  "aliases": {
+    "paper": "blue",
+    "ink": "black",
+    "primary": "red",
+    "secondary": "yellow",
+    "accent": "white"
+  },
+  "surfaces": [],
+  "native_style": {
+    "version": "garo-0.2-showa-japanese-print",
+    "palette": {
+      "blue": [
+        15,
+        173,
+        231
+      ],
+      "red": [
+        247,
+        46,
+        24
+      ],
+      "yellow": [
+        255,
+        241,
+        16
+      ],
+      "white": [
+        248,
+        245,
+        226
+      ],
+      "black": [
+        18,
+        27,
+        26
+      ]
+    },
+    "outline_width": 5,
+    "wobble": 1.6,
+    "registration_offset": [
+      2,
+      -1
+    ],
+    "texture_strength": 5,
+    "typography": "warped individual Japanese glyphs with vertical columns",
+    "print_finish": "patchy pigment, soft 650px scan, fine scratches and edge wear"
+  },
+  "native_interface": "canvas",
+  "native_methods": [
+    "shape",
+    "line",
+    "oval",
+    "dot",
+    "lettering",
+    "japanese",
+    "finish",
+    "crooked"
+  ],
+  "quality_status": "native migration verified: exact approved-case pixel parity and document API regression",
+  "capabilities": {
+    "color": "complete_original_palette",
+    "edge": "original_native_contours",
+    "brush": "original_case_toolkit",
+    "details": [
+      "shape",
+      "line",
+      "oval",
+      "dot",
+      "lettering",
+      "japanese",
+      "finish",
+      "crooked"
+    ],
+    "typography": "warped_japanese_and_vertical_lettering",
+    "contour_language": "wobbly variable-width ink contours + warped per-character Japanese"
+  },
+  "reference_policy": "No original image or external case toolkit read at runtime",
+  "migration_validation": {
+    "test": "tests/test_native_migrations.py",
+    "fixture": "tests/fixtures/native_migrations/garo_scene.py",
+    "exact_pixel_match": true,
+    "max_pixel_error": 0,
+    "external_case_reads": false,
+    "scope": "still image/native replay and document API; video not certified"
+  },
+  "typography": {
+    "native_operation": "lettering",
+    "japanese": true,
+    "vertical": true,
+    "per_character_warp": true,
+    "minimum_height_pixels": 20,
+    "embedding": {
+      "grain": 9,
+      "mottle": 12,
+      "stroke_length": 5,
+      "edge_softness": 0.18,
+      "coverage": 0.95,
+      "core_native_factor": 0.6,
+      "substrate_strength": 0.2
+    }
+  }
+}

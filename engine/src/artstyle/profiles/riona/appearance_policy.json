@@ -1,0 +1,147 @@
+{
+  "schema": "artstyle.appearance-policy.v1",
+  "groups": {
+    "sky": [
+      "aqua",
+      "bluegreen",
+      "sky_dusk"
+    ],
+    "water": [
+      "teal",
+      "water_deep",
+      "cyan"
+    ],
+    "vegetation": [
+      "dark",
+      "leaf_dark",
+      "wine",
+      "green"
+    ],
+    "ground": [
+      "dark",
+      "road",
+      "wine",
+      "asphalt"
+    ],
+    "architecture": [
+      "teal",
+      "bluegreen",
+      "aqua",
+      "mist",
+      "coral",
+      "gold",
+      "dark"
+    ],
+    "character": [
+      "ivory",
+      "cream",
+      "feather_shade"
+    ],
+    "cloth": [
+      "red",
+      "ruby",
+      "coral",
+      "amber"
+    ],
+    "metal": [
+      "dark",
+      "plum",
+      "rail",
+      "mist"
+    ],
+    "food": [
+      "sun",
+      "gold",
+      "amber",
+      "orange",
+      "coral"
+    ],
+    "glass": [
+      "cyan",
+      "aqua",
+      "mist"
+    ],
+    "graphic": [
+      "dark",
+      "ivory",
+      "sun"
+    ],
+    "light": [
+      "sun",
+      "ivory",
+      "amber",
+      "coral"
+    ]
+  },
+  "default_group": "architecture",
+  "highlight_strength": 0.12,
+  "specular_strength": 0.22,
+  "objects": {
+    "octopus": [
+      "red",
+      "ruby",
+      "coral",
+      "orange"
+    ],
+    "crab": [
+      "red",
+      "ruby",
+      "coral",
+      "orange"
+    ],
+    "grapes": [
+      "dark",
+      "plum",
+      "wine"
+    ],
+    "wall": [
+      "bluegreen",
+      "aqua",
+      "mist"
+    ]
+  },
+  "selection": {
+    "mode": "semantic_group",
+    "semantic_penalty": 0.0,
+    "lightness_weight": 0.85,
+    "chroma_weight": 1.0,
+    "hue_weight": 1.0,
+    "native_name_first": true,
+    "surfaces": {
+      "character": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "cloth": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "food": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "graphic": {
+        "mode": "semantic_group"
+      },
+      "light": {
+        "mode": "semantic_group"
+      }
+    },
+    "roles": {
+      "contour": {
+        "mode": "semantic_group"
+      },
+      "eye": {
+        "mode": "semantic_group"
+      },
+      "text": {
+        "mode": "semantic_group"
+      }
+    },
+    "tonal_limits": {
+      "shadow": {
+        "max_quantile": 0.4
+      },
+      "contour": {
+        "max_quantile": 0.4
+      },
+      "eye": {
+        "max_quantile": 0.4
+      },
+      "highlight": {
+        "min_quantile": 0.6
+      }
+    }
+  }
+}

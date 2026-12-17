@@ -1,0 +1,1122 @@
+{
+  "id": "cezanne",
+  "backend": "cezanne",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "native_scale": 3,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "form",
+      "brush_size",
+      "angle",
+      "opacity",
+      "material",
+      "tones"
+    ],
+    "fill": [
+      "form",
+      "brush_size",
+      "angle",
+      "opacity",
+      "material",
+      "tones"
+    ],
+    "ellipse": [
+      "form",
+      "brush_size",
+      "angle",
+      "opacity",
+      "material",
+      "tones"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "paper",
+    "primary": "teal",
+    "secondary": "red",
+    "accent": "ochre",
+    "ink": "dark"
+  },
+  "native_style": {
+    "version": "cezanne-3.0-modulated-tache",
+    "schema": "art.scene.v2",
+    "palette": {
+      "paper": [
+        134,
+        170,
+        161
+      ],
+      "teal": [
+        82,
+        142,
+        137
+      ],
+      "blue": [
+        66,
+        108,
+        142
+      ],
+      "dark": [
+        33,
+        62,
+        67
+      ],
+      "cream": [
+        212,
+        211,
+        172
+      ],
+      "white": [
+        229,
+        227,
+        197
+      ],
+      "lavender": [
+        141,
+        157,
+        166
+      ],
+      "brown": [
+        119,
+        82,
+        57
+      ],
+      "ochre": [
+        178,
+        138,
+        57
+      ],
+      "yellow": [
+        212,
+        179,
+        77
+      ],
+      "orange": [
+        190,
+        120,
+        52
+      ],
+      "red": [
+        169,
+        76,
+        57
+      ],
+      "green": [
+        101,
+        121,
+        76
+      ],
+      "coolcloth": [
+        97,
+        127,
+        141
+      ],
+      "midcloth": [
+        176,
+        189,
+        177
+      ],
+      "litcloth": [
+        220,
+        224,
+        195
+      ],
+      "breadshadow": [
+        118,
+        89,
+        58
+      ],
+      "breadmid": [
+        177,
+        139,
+        67
+      ],
+      "breadlight": [
+        201,
+        173,
+        101
+      ],
+      "fruitshadow": [
+        120,
+        114,
+        71
+      ],
+      "fruitmid": [
+        182,
+        121,
+        61
+      ],
+      "fruitlight": [
+        196,
+        166,
+        80
+      ],
+      "potshadow": [
+        87,
+        126,
+        120
+      ],
+      "potmid": [
+        170,
+        185,
+        160
+      ],
+      "potlight": [
+        207,
+        211,
+        172
+      ],
+      "crust": [
+        150,
+        102,
+        50
+      ],
+      "crumb": [
+        213,
+        200,
+        149
+      ],
+      "toast": [
+        182,
+        146,
+        76
+      ],
+      "toastmark": [
+        145,
+        99,
+        49
+      ],
+      "pore": [
+        162,
+        139,
+        93
+      ],
+      "lettuce": [
+        82,
+        110,
+        65
+      ],
+      "leaflight": [
+        143,
+        158,
+        94
+      ],
+      "cheese": [
+        214,
+        185,
+        107
+      ],
+      "tomato": [
+        164,
+        79,
+        55
+      ],
+      "tomatolight": [
+        199,
+        121,
+        72
+      ],
+      "seed": [
+        216,
+        188,
+        123
+      ],
+      "rose": [
+        205,
+        170,
+        172
+      ],
+      "pinklight": [
+        228,
+        204,
+        198
+      ],
+      "deepgreen": [
+        39,
+        68,
+        58
+      ],
+      "bluegreen": [
+        54,
+        98,
+        91
+      ],
+      "violetgrey": [
+        124,
+        126,
+        148
+      ],
+      "metallight": [
+        186,
+        198,
+        196
+      ],
+      "metalblue": [
+        92,
+        118,
+        132
+      ],
+      "terracotta": [
+        166,
+        92,
+        58
+      ],
+      "warmwhite": [
+        228,
+        218,
+        186
+      ],
+      "golden": [
+        206,
+        166,
+        74
+      ],
+      "reddeep": [
+        118,
+        53,
+        45
+      ],
+      "wooddark": [
+        78,
+        57,
+        42
+      ],
+      "woodlight": [
+        180,
+        146,
+        92
+      ],
+      "sage": [
+        148,
+        160,
+        120
+      ],
+      "navy": [
+        38,
+        55,
+        82
+      ],
+      "coolgrey": [
+        150,
+        160,
+        162
+      ],
+      "paleblue": [
+        164,
+        192,
+        188
+      ],
+      "umber": [
+        92,
+        68,
+        48
+      ],
+      "wall_ref_shadow": [
+        84,
+        146,
+        142
+      ],
+      "wall_ref_mid": [
+        91,
+        151,
+        148
+      ],
+      "wall_ref_light": [
+        102,
+        159,
+        154
+      ]
+    },
+    "fonts": {
+      "display": "GARA.TTF",
+      "body": "GARA.TTF"
+    },
+    "reference_features": "形体和参考色共同调制色场；每笔一个颜色音符，冷暖偏移与互补点缀由笔触携带。薄底、塑形、稀疏散笔三层；几何遮罩只约束落点，笔触可跨过边缘形成贯通。画布纹理与颜料脊由介质层生成，不做参考像素贴图。",
+    "grain": 0.5,
+    "mottle": 4,
+    "contour": 0.5,
+    "line_variation": 0.18,
+    "dry": false,
+    "edge_softness": 0,
+    "default_edge": null,
+    "edge_width": 0.4,
+    "ramps": {},
+    "dependencies": [
+      "Pillow",
+      "numpy"
+    ],
+    "stroke_size": 22,
+    "light_direction": [
+      -0.65,
+      -0.5,
+      0.65
+    ],
+    "working_scale": 3,
+    "tone_families": {
+      "paper": [
+        "bluegreen",
+        "teal",
+        "paper",
+        "paleblue",
+        "sage"
+      ],
+      "teal": [
+        "deepgreen",
+        "bluegreen",
+        "teal",
+        "paleblue",
+        "paper"
+      ],
+      "blue": [
+        "navy",
+        "blue",
+        "blue",
+        "lavender",
+        "metallight"
+      ],
+      "dark": [
+        "dark",
+        "dark",
+        "blue",
+        "violetgrey",
+        "lavender"
+      ],
+      "cream": [
+        "coolcloth",
+        "midcloth",
+        "litcloth",
+        "cream",
+        "warmwhite"
+      ],
+      "white": [
+        "coolgrey",
+        "coolcloth",
+        "midcloth",
+        "litcloth",
+        "white"
+      ],
+      "lavender": [
+        "violetgrey",
+        "lavender",
+        "coolcloth",
+        "midcloth",
+        "white"
+      ],
+      "brown": [
+        "wooddark",
+        "brown",
+        "ochre",
+        "woodlight",
+        "cream"
+      ],
+      "ochre": [
+        "breadshadow",
+        "breadmid",
+        "breadlight",
+        "golden",
+        "cream"
+      ],
+      "yellow": [
+        "ochre",
+        "breadlight",
+        "yellow",
+        "golden",
+        "cream"
+      ],
+      "orange": [
+        "fruitshadow",
+        "fruitmid",
+        "orange",
+        "fruitlight",
+        "yellow"
+      ],
+      "red": [
+        "reddeep",
+        "brown",
+        "red",
+        "orange",
+        "tomatolight"
+      ],
+      "green": [
+        "deepgreen",
+        "green",
+        "lettuce",
+        "leaflight",
+        "sage"
+      ],
+      "coolcloth": [
+        "coolgrey",
+        "coolcloth",
+        "lavender",
+        "midcloth",
+        "litcloth"
+      ],
+      "midcloth": [
+        "coolgrey",
+        "coolcloth",
+        "midcloth",
+        "paleblue",
+        "litcloth"
+      ],
+      "litcloth": [
+        "coolgrey",
+        "coolcloth",
+        "paleblue",
+        "litcloth",
+        "cream"
+      ],
+      "breadshadow": [
+        "wooddark",
+        "breadshadow",
+        "brown",
+        "breadmid",
+        "breadlight"
+      ],
+      "breadmid": [
+        "breadshadow",
+        "breadmid",
+        "breadlight",
+        "golden",
+        "cream"
+      ],
+      "breadlight": [
+        "breadmid",
+        "breadlight",
+        "golden",
+        "cream",
+        "warmwhite"
+      ],
+      "fruitshadow": [
+        "deepgreen",
+        "fruitshadow",
+        "fruitmid",
+        "orange",
+        "fruitlight"
+      ],
+      "fruitmid": [
+        "fruitshadow",
+        "fruitmid",
+        "orange",
+        "fruitlight",
+        "yellow"
+      ],
+      "fruitlight": [
+        "fruitmid",
+        "fruitlight",
+        "yellow",
+        "golden",
+        "cream"
+      ],
+      "potshadow": [
+        "deepgreen",
+        "bluegreen",
+        "potshadow",
+        "potmid",
+        "potlight"
+      ],
+      "potmid": [
+        "potshadow",
+        "potmid",
+        "potlight",
+        "cream",
+        "warmwhite"
+      ],
+      "potlight": [
+        "potmid",
+        "potlight",
+        "cream",
+        "warmwhite",
+        "white"
+      ],
+      "crust": [
+        "wooddark",
+        "brown",
+        "crust",
+        "toast",
+        "breadlight"
+      ],
+      "crumb": [
+        "pore",
+        "crumb",
+        "cream",
+        "warmwhite",
+        "white"
+      ],
+      "toast": [
+        "brown",
+        "toastmark",
+        "crust",
+        "toast",
+        "breadlight"
+      ],
+      "toastmark": [
+        "brown",
+        "toastmark",
+        "crust",
+        "toast",
+        "breadlight"
+      ],
+      "pore": [
+        "breadshadow",
+        "pore",
+        "crumb",
+        "cream",
+        "warmwhite"
+      ],
+      "lettuce": [
+        "deepgreen",
+        "green",
+        "lettuce",
+        "leaflight",
+        "sage"
+      ],
+      "leaflight": [
+        "green",
+        "lettuce",
+        "leaflight",
+        "sage",
+        "cream"
+      ],
+      "cheese": [
+        "ochre",
+        "breadlight",
+        "cheese",
+        "yellow",
+        "cream"
+      ],
+      "tomato": [
+        "reddeep",
+        "red",
+        "tomato",
+        "tomatolight",
+        "fruitlight"
+      ],
+      "tomatolight": [
+        "red",
+        "tomato",
+        "tomatolight",
+        "fruitlight",
+        "yellow"
+      ],
+      "seed": [
+        "pore",
+        "crumb",
+        "seed",
+        "cream",
+        "warmwhite"
+      ],
+      "rose": [
+        "violetgrey",
+        "rose",
+        "pinklight",
+        "cream",
+        "white"
+      ],
+      "pinklight": [
+        "rose",
+        "pinklight",
+        "cream",
+        "warmwhite",
+        "white"
+      ],
+      "deepgreen": [
+        "dark",
+        "deepgreen",
+        "green",
+        "bluegreen",
+        "leaflight"
+      ],
+      "bluegreen": [
+        "deepgreen",
+        "bluegreen",
+        "teal",
+        "sage",
+        "paper"
+      ],
+      "violetgrey": [
+        "dark",
+        "violetgrey",
+        "lavender",
+        "coolcloth",
+        "midcloth"
+      ],
+      "metallight": [
+        "metalblue",
+        "coolcloth",
+        "metallight",
+        "white",
+        "warmwhite"
+      ],
+      "metalblue": [
+        "dark",
+        "metalblue",
+        "coolcloth",
+        "metallight",
+        "white"
+      ],
+      "terracotta": [
+        "reddeep",
+        "terracotta",
+        "orange",
+        "breadlight",
+        "cream"
+      ],
+      "warmwhite": [
+        "litcloth",
+        "cream",
+        "warmwhite",
+        "white",
+        "white"
+      ],
+      "golden": [
+        "ochre",
+        "breadlight",
+        "golden",
+        "yellow",
+        "cream"
+      ],
+      "reddeep": [
+        "dark",
+        "reddeep",
+        "brown",
+        "red",
+        "terracotta"
+      ],
+      "wooddark": [
+        "dark",
+        "wooddark",
+        "brown",
+        "woodlight",
+        "cream"
+      ],
+      "woodlight": [
+        "brown",
+        "woodlight",
+        "breadlight",
+        "cream",
+        "warmwhite"
+      ],
+      "sage": [
+        "bluegreen",
+        "green",
+        "lettuce",
+        "sage",
+        "cream"
+      ],
+      "navy": [
+        "dark",
+        "navy",
+        "blue",
+        "lavender",
+        "metallight"
+      ],
+      "coolgrey": [
+        "dark",
+        "violetgrey",
+        "coolgrey",
+        "lavender",
+        "litcloth"
+      ],
+      "paleblue": [
+        "bluegreen",
+        "teal",
+        "paleblue",
+        "litcloth",
+        "white"
+      ],
+      "umber": [
+        "dark",
+        "umber",
+        "brown",
+        "woodlight",
+        "cream"
+      ],
+      "wall_ref_mid": [
+        "wall_ref_shadow",
+        "wall_ref_mid",
+        "wall_ref_light"
+      ]
+    },
+    "accent_families": {
+      "paper": [
+        "lavender",
+        "rose",
+        "paleblue"
+      ],
+      "teal": [
+        "rose",
+        "lavender",
+        "paleblue"
+      ],
+      "blue": [
+        "ochre",
+        "orange",
+        "teal"
+      ],
+      "dark": [
+        "ochre",
+        "teal",
+        "lavender"
+      ],
+      "cream": [
+        "lavender",
+        "ochre",
+        "rose"
+      ],
+      "white": [
+        "lavender",
+        "coolcloth",
+        "ochre"
+      ],
+      "lavender": [
+        "ochre",
+        "green",
+        "orange"
+      ],
+      "brown": [
+        "blue",
+        "teal",
+        "orange"
+      ],
+      "ochre": [
+        "blue",
+        "green",
+        "lavender"
+      ],
+      "yellow": [
+        "lavender",
+        "green",
+        "blue"
+      ],
+      "orange": [
+        "green",
+        "blue",
+        "lavender",
+        "yellow"
+      ],
+      "red": [
+        "green",
+        "blue",
+        "leaflight",
+        "yellow"
+      ],
+      "green": [
+        "ochre",
+        "red",
+        "blue",
+        "leaflight"
+      ],
+      "coolcloth": [
+        "ochre",
+        "rose",
+        "orange"
+      ],
+      "midcloth": [
+        "ochre",
+        "lavender",
+        "green"
+      ],
+      "litcloth": [
+        "ochre",
+        "lavender",
+        "blue"
+      ],
+      "breadshadow": [
+        "blue",
+        "teal",
+        "lavender"
+      ],
+      "breadmid": [
+        "blue",
+        "lavender",
+        "green"
+      ],
+      "breadlight": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "fruitshadow": [
+        "ochre",
+        "yellow",
+        "blue"
+      ],
+      "fruitmid": [
+        "green",
+        "blue",
+        "lavender"
+      ],
+      "fruitlight": [
+        "lavender",
+        "green",
+        "blue"
+      ],
+      "potshadow": [
+        "ochre",
+        "rose",
+        "orange"
+      ],
+      "potmid": [
+        "ochre",
+        "bluegreen",
+        "rose"
+      ],
+      "potlight": [
+        "lavender",
+        "bluegreen",
+        "ochre"
+      ],
+      "crust": [
+        "blue",
+        "teal",
+        "green"
+      ],
+      "crumb": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "toast": [
+        "blue",
+        "lavender",
+        "green"
+      ],
+      "toastmark": [
+        "blue",
+        "lavender",
+        "green"
+      ],
+      "pore": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "lettuce": [
+        "ochre",
+        "red",
+        "blue"
+      ],
+      "leaflight": [
+        "ochre",
+        "red",
+        "blue"
+      ],
+      "cheese": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "tomato": [
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "tomatolight": [
+        "green",
+        "blue",
+        "lavender"
+      ],
+      "seed": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "rose": [
+        "green",
+        "ochre",
+        "blue"
+      ],
+      "pinklight": [
+        "green",
+        "ochre",
+        "blue"
+      ],
+      "deepgreen": [
+        "ochre",
+        "rose",
+        "orange"
+      ],
+      "bluegreen": [
+        "ochre",
+        "rose",
+        "orange"
+      ],
+      "violetgrey": [
+        "ochre",
+        "green",
+        "orange"
+      ],
+      "metallight": [
+        "ochre",
+        "rose",
+        "blue"
+      ],
+      "metalblue": [
+        "ochre",
+        "orange",
+        "rose"
+      ],
+      "terracotta": [
+        "blue",
+        "teal",
+        "green"
+      ],
+      "warmwhite": [
+        "lavender",
+        "ochre",
+        "green"
+      ],
+      "golden": [
+        "lavender",
+        "blue",
+        "green"
+      ],
+      "reddeep": [
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "wooddark": [
+        "blue",
+        "teal",
+        "orange"
+      ],
+      "woodlight": [
+        "blue",
+        "lavender",
+        "green"
+      ],
+      "sage": [
+        "ochre",
+        "red",
+        "blue"
+      ],
+      "navy": [
+        "ochre",
+        "rose",
+        "teal"
+      ],
+      "coolgrey": [
+        "ochre",
+        "rose",
+        "orange"
+      ],
+      "paleblue": [
+        "ochre",
+        "rose",
+        "lavender"
+      ],
+      "umber": [
+        "blue",
+        "teal",
+        "orange"
+      ],
+      "wall_ref_mid": [
+        "wall_ref_shadow",
+        "wall_ref_mid",
+        "wall_ref_light"
+      ]
+    },
+    "ground": [
+      119,
+      128,
+      109
+    ],
+    "reference_anchored_roles": [
+      "wall_ref_shadow",
+      "wall_ref_mid",
+      "wall_ref_light"
+    ]
+  },
+  "quality_status": "native_media modulated_tache_2026",
+  "capabilities": {
+    "brush": "native_modulated_tache",
+    "form": "native_surface_normals",
+    "detail_enrichment": {
+      "provider": "artstyle.profiles.cezanne.details",
+      "scope": "reference-specific native motifs within caller-provided regions",
+      "reference_features": [
+        "tonal planes",
+        "primrose petals"
+      ]
+    }
+  },
+  "identity_materials": {
+    "case": "dark",
+    "rim": "ochre",
+    "face": "paper",
+    "accent": "orange",
+    "light": "cream",
+    "ink": "dark",
+    "logo": "dark",
+    "shape": "faceted",
+    "logo_on_dark": "white"
+  },
+  "implementation": "cezanne",
+  "pigment_format": "rgb",
+  "semantic_appearances": {
+    "wall.primrose": {
+      "category": [
+        "environment"
+      ],
+      "object": [
+        "wall"
+      ],
+      "material": [
+        "plaster"
+      ],
+      "pigment": "wall_ref_mid",
+      "options": {
+        "tones": [
+          "wall_ref_shadow",
+          "wall_ref_mid",
+          "wall_ref_light"
+        ],
+        "form": {
+          "kind": "plane"
+        }
+      }
+    },
+    "linen.white": {
+      "category": [
+        "household"
+      ],
+      "object": [
+        "tablecloth"
+      ],
+      "material": [
+        "linen"
+      ],
+      "part": [
+        "body"
+      ],
+      "pigment": "litcloth",
+      "options": {
+        "tones": [
+          "midcloth",
+          "litcloth",
+          "cream"
+        ]
+      }
+    }
+  },
+  "typography": {
+    "embedding": {
+      "grain": 6,
+      "mottle": 16,
+      "stroke_length": 9,
+      "edge_softness": 0.14,
+      "coverage": 0.97,
+      "core_native_factor": 0.52,
+      "substrate_strength": 0.2
+    }
+  }
+}

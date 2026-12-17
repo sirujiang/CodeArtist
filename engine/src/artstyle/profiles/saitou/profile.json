@@ -1,0 +1,338 @@
+{
+  "id": "saitou",
+  "implementation": "saitou",
+  "backend": "migrated_native",
+  "state_model": "ordered_native_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "operations": [
+    "fill",
+    "stroke",
+    "ellipse"
+  ],
+  "option_keys": {
+    "fill": [
+      "brush",
+      "soft",
+      "rough",
+      "opacity",
+      "light",
+      "radius",
+      "colors",
+      "count",
+      "length",
+      "breadth",
+      "angle",
+      "spread"
+    ],
+    "stroke": [
+      "rough",
+      "opacity"
+    ],
+    "ellipse": [
+      "brush",
+      "soft",
+      "rough",
+      "opacity"
+    ]
+  },
+  "defaults": {},
+  "aliases": {
+    "paper": "sky",
+    "ink": "black",
+    "primary": "yellow",
+    "secondary": "water",
+    "accent": "star"
+  },
+  "surfaces": [],
+  "native_style": {
+    "version": "saitou-nocturne-0.5-lit-grass",
+    "palette": {
+      "sky": [
+        65,
+        105,
+        123
+      ],
+      "sky_light": [
+        86,
+        126,
+        139
+      ],
+      "hill": [
+        35,
+        69,
+        66
+      ],
+      "grass": [
+        62,
+        92,
+        79
+      ],
+      "black": [
+        19,
+        29,
+        30
+      ],
+      "coat": [
+        27,
+        39,
+        39
+      ],
+      "skin": [
+        146,
+        146,
+        131
+      ],
+      "wood": [
+        75,
+        74,
+        62
+      ],
+      "yellow": [
+        241,
+        226,
+        103
+      ],
+      "core": [
+        247,
+        234,
+        125
+      ],
+      "star": [
+        188,
+        209,
+        207
+      ],
+      "water": [
+        57,
+        95,
+        111
+      ],
+      "sky_deep": [
+        42,
+        74,
+        92
+      ],
+      "sky_mist": [
+        116,
+        152,
+        162
+      ],
+      "water_deep": [
+        34,
+        64,
+        80
+      ],
+      "water_shimmer": [
+        98,
+        138,
+        150
+      ],
+      "pine_dark": [
+        24,
+        50,
+        48
+      ],
+      "moss_light": [
+        92,
+        122,
+        98
+      ],
+      "wood_dark": [
+        48,
+        46,
+        40
+      ],
+      "wood_warm": [
+        108,
+        96,
+        76
+      ],
+      "earth_mid": [
+        86,
+        80,
+        68
+      ],
+      "wall_slate": [
+        64,
+        82,
+        90
+      ],
+      "wall_ochre": [
+        124,
+        114,
+        92
+      ],
+      "cream_soft": [
+        214,
+        218,
+        204
+      ],
+      "feather_shade": [
+        128,
+        138,
+        136
+      ],
+      "rust_red": [
+        156,
+        78,
+        72
+      ],
+      "coral_soft": [
+        186,
+        108,
+        96
+      ],
+      "plum_night": [
+        76,
+        64,
+        88
+      ],
+      "amber_soft": [
+        214,
+        174,
+        88
+      ],
+      "ochre_gold": [
+        186,
+        144,
+        72
+      ]
+    },
+    "brushes": [
+      "directional split bristle oil strokes",
+      "clustered upright grass paint",
+      "broken horizontal water paint",
+      "broad yellow-green pigment halo",
+      "diffuse reflection under interrupted highlights",
+      "final-layer painted cross stars",
+      "masked water glints",
+      "fine low-contrast directional bristles"
+    ],
+    "white_ripples": {
+      "bands": 42,
+      "colors": [
+        [
+          225,
+          237,
+          223
+        ],
+        [
+          206,
+          226,
+          218
+        ],
+        [
+          235,
+          239,
+          211
+        ]
+      ]
+    },
+    "grass_lighting": {
+      "shadow_colors": [
+        [
+          26,
+          54,
+          51
+        ],
+        [
+          37,
+          70,
+          58
+        ],
+        [
+          51,
+          86,
+          66
+        ],
+        [
+          64,
+          96,
+          73
+        ]
+      ],
+      "light_colors": [
+        [
+          99,
+          126,
+          78
+        ],
+        [
+          126,
+          145,
+          89
+        ],
+        [
+          153,
+          162,
+          100
+        ],
+        [
+          87,
+          117,
+          77
+        ]
+      ]
+    }
+  },
+  "native_interface": "canvas",
+  "native_methods": [
+    "mask",
+    "pigment",
+    "region",
+    "stroke",
+    "oil_marks",
+    "halo",
+    "reflected_glow",
+    "white_ripples",
+    "lit_grass",
+    "glints",
+    "cross_star",
+    "scumble",
+    "speckles"
+  ],
+  "quality_status": "native migration verified: exact approved-case pixel parity and document API regression",
+  "capabilities": {
+    "color": "complete_original_palette",
+    "edge": "original_native_contours",
+    "brush": "original_case_toolkit",
+    "details": [
+      "mask",
+      "pigment",
+      "region",
+      "stroke",
+      "oil_marks",
+      "halo",
+      "reflected_glow",
+      "white_ripples",
+      "lit_grass",
+      "glints",
+      "cross_star",
+      "scumble",
+      "speckles"
+    ],
+    "typography": "not_exposed",
+    "contour_language": "soft oil silhouettes and short directional brushwork"
+  },
+  "reference_policy": "No original image or external case toolkit read at runtime",
+  "migration_validation": {
+    "test": "tests/test_native_migrations.py",
+    "fixture": "tests/fixtures/native_migrations/saitou_scene.py",
+    "exact_pixel_match": true,
+    "max_pixel_error": 0,
+    "external_case_reads": false,
+    "scope": "still image/native replay and document API; video not certified"
+  },
+  "typography": {
+    "embedding": {
+      "grain": 9,
+      "mottle": 12,
+      "stroke_length": 7,
+      "edge_softness": 0.1,
+      "coverage": 0.96,
+      "core_native_factor": 0.5,
+      "substrate_strength": 0.2
+    }
+  }
+}

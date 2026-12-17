@@ -1,0 +1,335 @@
+{
+  "version": 5,
+  "categories": {
+    "architecture": "建筑空间",
+    "furniture": "家具",
+    "textile": "织物",
+    "vessel": "容器包装",
+    "tool": "工具器具",
+    "character": "人物动物",
+    "plant": "植物",
+    "food": "食物",
+    "graphic": "图文标识"
+  },
+  "category_colors": {
+    "architecture": {
+      "base": "wall",
+      "shadow": "quilt_scroll",
+      "highlight": "cream",
+      "accent": "rose",
+      "pattern": "quilt_scroll",
+      "detail": "wood"
+    },
+    "furniture": {
+      "base": "wood",
+      "shadow": "black",
+      "highlight": "floor",
+      "accent": "food",
+      "pattern": "floor",
+      "detail": "black"
+    },
+    "textile": {
+      "base": "cream",
+      "shadow": "furshade",
+      "highlight": "fur",
+      "accent": "rose",
+      "pattern": "quilt_scroll",
+      "detail": "quilt_scroll"
+    },
+    "vessel": {
+      "base": "cream",
+      "shadow": "furshade",
+      "highlight": "fur",
+      "accent": "blue",
+      "pattern": "quilt_scroll",
+      "detail": "wood"
+    },
+    "tool": {
+      "base": "cream",
+      "shadow": "quilt_scroll",
+      "highlight": "fur",
+      "accent": "wood",
+      "pattern": "quilt_scroll",
+      "detail": "black"
+    },
+    "character": {
+      "base": "fur",
+      "shadow": "furshade",
+      "highlight": "cream",
+      "accent": "rose",
+      "pattern": "ear",
+      "detail": "black",
+      "patch": "ear",
+      "eye": "black"
+    },
+    "plant": {
+      "base": "leaf",
+      "shadow": "leaf",
+      "highlight": "food",
+      "accent": "rose",
+      "pattern": "leaf",
+      "detail": "wood",
+      "flower": "rose"
+    },
+    "food": {
+      "base": "food",
+      "shadow": "ear",
+      "highlight": "cream",
+      "accent": "food",
+      "pattern": "ear",
+      "detail": "wood"
+    },
+    "graphic": {
+      "base": "cream",
+      "shadow": "wood",
+      "highlight": "cream",
+      "accent": "rose",
+      "pattern": "blue",
+      "detail": "wood"
+    }
+  },
+  "object_colors": {
+    "floor": {
+      "base": "floor",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "wood",
+      "pattern": "wood",
+      "detail": "wood"
+    },
+    "beams": {
+      "base": "wood",
+      "shadow": "black",
+      "highlight": "floor",
+      "accent": "floor",
+      "pattern": "floor",
+      "detail": "black"
+    },
+    "door_frame": {
+      "base": "wood",
+      "shadow": "black",
+      "highlight": "floor",
+      "accent": "floor",
+      "pattern": "floor",
+      "detail": "black"
+    },
+    "skirting": {
+      "base": "wood",
+      "shadow": "black",
+      "highlight": "floor",
+      "accent": "floor",
+      "pattern": "floor",
+      "detail": "black"
+    },
+    "canvas": {
+      "base": "cream"
+    },
+    "plant_pot": {
+      "base": "ear",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "food",
+      "pattern": "food",
+      "detail": "wood"
+    },
+    "basket": {
+      "base": "floor",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "cream",
+      "pattern": "food",
+      "detail": "wood"
+    },
+    "dog_basket": {
+      "base": "floor",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "cream",
+      "pattern": "food",
+      "detail": "wood"
+    },
+    "seed_tray": {
+      "base": "floor",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "leaf",
+      "pattern": "floor",
+      "detail": "wood"
+    },
+    "chalkboard": {
+      "base": "black",
+      "detail": "cream",
+      "highlight": "cream"
+    },
+    "shop_sign": {
+      "base": "wood",
+      "detail": "cream",
+      "highlight": "cream"
+    },
+    "open_sign": {
+      "base": "cream",
+      "detail": "wood"
+    },
+    "oven": {
+      "base": "ear",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "food",
+      "pattern": "food",
+      "detail": "black"
+    },
+    "threshold": {
+      "base": "cream",
+      "shadow": "wood",
+      "highlight": "food",
+      "accent": "food",
+      "pattern": "food",
+      "detail": "wood"
+    },
+    "garden": {
+      "base": "furshade",
+      "shadow": "leaf",
+      "accent": "rose",
+      "pattern": "leaf"
+    }
+  },
+  "colors": {
+    "scroll": "quilt_scroll",
+    "scroll_secondary": "blue",
+    "wall_flower": "rose",
+    "wall_leaf": "leaf"
+  },
+  "decorations": {
+    "tablecloth_scroll": {
+      "objects": [
+        "tablecloth"
+      ],
+      "categories": [
+        "textile"
+      ],
+      "parts": [
+        "base"
+      ],
+      "motif": "scroll",
+      "rows": 3,
+      "cols": 4,
+      "motif_scale": 0.9,
+      "motif_jitter": 0.1,
+      "motif_coverage": 1,
+      "primary": "scroll",
+      "secondary": "scroll_secondary"
+    },
+    "apron_scroll": {
+      "objects": [
+        "apron"
+      ],
+      "categories": [
+        "textile"
+      ],
+      "parts": [
+        "base"
+      ],
+      "motif": "scroll",
+      "rows": 3,
+      "cols": 4,
+      "motif_scale": 0.9,
+      "motif_jitter": 0.1,
+      "motif_coverage": 1,
+      "primary": "scroll",
+      "secondary": "scroll_secondary"
+    },
+    "reference_wall_flowers": {
+      "objects": [
+        "wall",
+        "shed_wall"
+      ],
+      "categories": [
+        "architecture"
+      ],
+      "parts": [
+        "base"
+      ],
+      "motif": "rose",
+      "rows": 6,
+      "cols": 10,
+      "motif_scale": 0.65,
+      "motif_jitter": 0.13,
+      "motif_coverage": 0.7,
+      "primary": "wall_flower",
+      "secondary": "wall_leaf"
+    }
+  },
+  "color_blend": {
+    "strength": 0.35,
+    "lightness_strength": 0.15,
+    "semantic_bias": 0.25,
+    "candidates": {
+      "architecture": [
+        "wall",
+        "cream",
+        "wood",
+        "floor",
+        "ear",
+        "rose",
+        "furshade"
+      ],
+      "furniture": [
+        "wood",
+        "floor",
+        "ear",
+        "food",
+        "cream",
+        "blue"
+      ],
+      "textile": [
+        "cream",
+        "blue",
+        "quilt_scroll",
+        "rose",
+        "furshade"
+      ],
+      "vessel": [
+        "cream",
+        "furshade",
+        "blue",
+        "ear",
+        "food",
+        "wood"
+      ],
+      "tool": [
+        "cream",
+        "furshade",
+        "blue",
+        "wood",
+        "black"
+      ],
+      "character": [
+        "fur",
+        "furshade",
+        "ear",
+        "cream",
+        "black",
+        "rose"
+      ],
+      "plant": [
+        "leaf",
+        "rose",
+        "food",
+        "cream"
+      ],
+      "food": [
+        "food",
+        "ear",
+        "cream",
+        "wood"
+      ],
+      "graphic": [
+        "cream",
+        "wood",
+        "black",
+        "rose",
+        "blue"
+      ]
+    }
+  }
+}

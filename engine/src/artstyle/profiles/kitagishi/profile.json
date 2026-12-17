@@ -1,0 +1,473 @@
+{
+  "id": "kitagishi",
+  "backend": "node",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "footprint",
+  "pressure": "geometric_contact_width",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "axis",
+      "edge",
+      "edge_width",
+      "hatch",
+      "opacity",
+      "ramp",
+      "softness",
+      "surface",
+      "dryness",
+      "scumble"
+    ],
+    "fill": [
+      "axis",
+      "edge",
+      "edge_width",
+      "hatch",
+      "opacity",
+      "ramp",
+      "softness",
+      "surface",
+      "dryness",
+      "scumble"
+    ],
+    "ellipse": [
+      "axis",
+      "edge",
+      "edge_width",
+      "hatch",
+      "opacity",
+      "ramp",
+      "softness",
+      "surface",
+      "dryness",
+      "scumble"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [
+    "flat"
+  ],
+  "aliases": {
+    "paper": "paper",
+    "ink": "ink",
+    "primary": "orange",
+    "secondary": "pink",
+    "accent": "blue"
+  },
+  "capabilities": {
+    "color": "native_full_palette_and_native_mixing_rules",
+    "edge": "native_painter_owned",
+    "substrate": "native_ground_only",
+    "layering": "ordered_canvas",
+    "brush": "multiscale_dry_gouache_scumble",
+    "wetness_control": false,
+    "dryness_control": false,
+    "decorative_surfaces": [
+      "flat"
+    ],
+    "motifs": {
+      "module": "artstyle.profiles.kitagishi.motifs",
+      "functions": [
+        "flower",
+        "leaf"
+      ],
+      "scope": "reusable normalized floral geometry; no fox geometry"
+    }
+  },
+  "native_style": {
+    "version": "kitagishi-3.2-rich-rounded-gouache",
+    "schema": "art.scene.v2",
+    "palette": {
+      "paper": [
+        142,
+        173,
+        158
+      ],
+      "ink": [
+        27,
+        25,
+        25
+      ],
+      "cream": [
+        245,
+        242,
+        228
+      ],
+      "white": [
+        241,
+        241,
+        241
+      ],
+      "yellow": [
+        222,
+        175,
+        44
+      ],
+      "red": [
+        153,
+        52,
+        48
+      ],
+      "pink": [
+        221,
+        144,
+        162
+      ],
+      "rose": [
+        199,
+        40,
+        120
+      ],
+      "blue": [
+        54,
+        117,
+        156
+      ],
+      "sky": [
+        170,
+        203,
+        217
+      ],
+      "green": [
+        67,
+        94,
+        76
+      ],
+      "mint": [
+        129,
+        178,
+        172
+      ],
+      "orange": [
+        220,
+        120,
+        55
+      ],
+      "rust": [
+        206,
+        77,
+        28
+      ],
+      "brown": [
+        146,
+        82,
+        47
+      ],
+      "purple": [
+        113,
+        92,
+        183
+      ],
+      "lavender": [
+        192,
+        177,
+        215
+      ],
+      "sage": [
+        126,
+        156,
+        141
+      ],
+      "leaf": [
+        77,
+        104,
+        84
+      ],
+      "charcoal": [
+        78,
+        87,
+        93
+      ],
+      "sample_00": [
+        146,
+        173,
+        159
+      ],
+      "sample_01": [
+        185,
+        211,
+        222
+      ],
+      "sample_02": [
+        111,
+        138,
+        122
+      ],
+      "sample_03": [
+        244,
+        243,
+        239
+      ],
+      "sample_04": [
+        131,
+        156,
+        143
+      ],
+      "sample_05": [
+        65,
+        94,
+        116
+      ],
+      "sample_06": [
+        242,
+        235,
+        217
+      ],
+      "sample_07": [
+        81,
+        127,
+        157
+      ],
+      "sample_08": [
+        169,
+        52,
+        39
+      ],
+      "sample_09": [
+        199,
+        163,
+        114
+      ],
+      "sample_10": [
+        78,
+        87,
+        93
+      ],
+      "sample_11": [
+        233,
+        228,
+        232
+      ],
+      "sample_12": [
+        217,
+        144,
+        96
+      ],
+      "sample_13": [
+        215,
+        112,
+        170
+      ],
+      "sample_14": [
+        154,
+        130,
+        151
+      ],
+      "sample_15": [
+        212,
+        219,
+        215
+      ],
+      "sample_16": [
+        83,
+        104,
+        89
+      ],
+      "sample_17": [
+        87,
+        97,
+        119
+      ],
+      "sample_18": [
+        93,
+        111,
+        123
+      ],
+      "sample_19": [
+        165,
+        190,
+        202
+      ],
+      "sample_20": [
+        222,
+        169,
+        183
+      ],
+      "sample_21": [
+        196,
+        79,
+        140
+      ],
+      "sample_22": [
+        120,
+        115,
+        138
+      ],
+      "sample_23": [
+        157,
+        190,
+        189
+      ],
+      "sample_24": [
+        179,
+        190,
+        173
+      ],
+      "sample_25": [
+        162,
+        162,
+        167
+      ],
+      "sample_26": [
+        233,
+        202,
+        213
+      ],
+      "sample_27": [
+        131,
+        115,
+        183
+      ],
+      "sample_28": [
+        117,
+        130,
+        131
+      ],
+      "sample_29": [
+        159,
+        84,
+        82
+      ],
+      "sample_30": [
+        198,
+        194,
+        193
+      ],
+      "sample_31": [
+        27,
+        25,
+        25
+      ],
+      "sample_32": [
+        201,
+        110,
+        71
+      ],
+      "sample_33": [
+        181,
+        147,
+        159
+      ],
+      "sample_34": [
+        197,
+        115,
+        144
+      ],
+      "sample_35": [
+        56,
+        63,
+        69
+      ],
+      "sample_36": [
+        217,
+        145,
+        187
+      ],
+      "sample_37": [
+        152,
+        59,
+        58
+      ],
+      "sample_38": [
+        125,
+        148,
+        164
+      ],
+      "sample_39": [
+        147,
+        135,
+        187
+      ],
+      "sample_40": [
+        151,
+        133,
+        114
+      ],
+      "sample_41": [
+        165,
+        62,
+        106
+      ],
+      "sample_42": [
+        212,
+        167,
+        142
+      ],
+      "sample_43": [
+        197,
+        186,
+        215
+      ],
+      "sample_44": [
+        222,
+        186,
+        85
+      ],
+      "sample_45": [
+        146,
+        97,
+        70
+      ],
+      "sample_46": [
+        124,
+        182,
+        153
+      ],
+      "sample_47": [
+        178,
+        186,
+        139
+      ]
+    },
+    "ramps": {},
+    "medium": "gouache",
+    "reference_features": "Muted sage foliage, powder blue field, saturated pink and red floral gouache, orange animals, chalky broken pigment and soft cut edges.",
+    "fonts": {
+      "display": "comicbd.ttf",
+      "body": "arial.ttf"
+    },
+    "grain": 1.2,
+    "mottle": 22,
+    "contour": 0.45,
+    "line_variation": 0.09,
+    "dry": true,
+    "edge_softness": 0.75,
+    "default_edge": null,
+    "edge_width": 0.9,
+    "pigment_mix": 0.035,
+    "pigment_families": {
+      "orange": "rust",
+      "pink": "rose",
+      "blue": "sky",
+      "green": "sage",
+      "purple": "lavender",
+      "paper": "sage"
+    },
+    "corner_radius": 14
+  },
+  "quality_status": "updated_reference; fox_scene_visual_review",
+  "implementation": "kitagishi",
+  "pigment_format": "rgb",
+  "typography": {
+    "options": {
+      "softness": 0.05,
+      "edge": null
+    },
+    "minimum_height_pixels": 16,
+    "description": "Native illustrated pigment with restrained edge softening",
+    "embedding": {
+      "grain": 7,
+      "mottle": 11,
+      "stroke_length": 10,
+      "edge_softness": 0.2,
+      "coverage": 0.97,
+      "core_native_factor": 0.48,
+      "substrate_strength": 0.2
+    }
+  }
+}

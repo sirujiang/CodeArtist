@@ -1,0 +1,205 @@
+{
+  "id": "garybunt",
+  "name": "Gary Bunt-小狗晚餐广告",
+  "backend": "homely_oil",
+  "implementation": "garybunt",
+  "state_model": "ordered_loaded_bristles",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "material",
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "pattern",
+      "exclude",
+      "cols",
+      "rows"
+    ],
+    "fill": [
+      "material",
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "pattern",
+      "exclude",
+      "cols",
+      "rows",
+      "pattern_surface",
+      "motif",
+      "motif_scale",
+      "motif_jitter",
+      "motif_coverage",
+      "motif_primary",
+      "motif_secondary"
+    ],
+    "ellipse": [
+      "material",
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "pattern",
+      "exclude",
+      "cols",
+      "rows",
+      "pattern_surface",
+      "motif",
+      "motif_scale",
+      "motif_jitter",
+      "motif_coverage",
+      "motif_primary",
+      "motif_secondary"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "cream",
+    "ink": "black",
+    "primary": "blue",
+    "secondary": "rose",
+    "accent": "food"
+  },
+  "native_style": {
+    "version": "garybunt-1.0-loaded-relief",
+    "palette": {
+      "wall": "#7299c1",
+      "rose": "#8c405e",
+      "leaf": "#435745",
+      "wood": "#211713",
+      "floor": "#62422c",
+      "fur": "#f3f0e5",
+      "furshade": "#afbaba",
+      "ear": "#58332b",
+      "black": "#1b2322",
+      "blue": "#537ca8",
+      "cream": "#f1e9d8",
+      "food": "#81542e",
+      "quilt_scroll": "#607e9e"
+    },
+    "brush_model": "Curved individual bristles mix neighbouring pigment tones per stroke. Overlapping strokes build a height field with directional ridge illumination. Fur changes stroke direction around form; wall and wood use broader dragged strokes.",
+    "surface": {
+      "fine_grain": 1.5,
+      "pigment_grain": 1.8,
+      "weave": 0.65,
+      "saturation": 1.075
+    },
+    "edge_brush": {
+      "passes": 3,
+      "scale": 1,
+      "description": "Crossing contour bristles precede softer interior paint; shape edges stay irregular rather than globally blurred."
+    },
+    "motifs": {
+      "rose_wallpaper": "loose rose clusters with olive leaves",
+      "quilt_scroll": "broken blue spiral/C-scroll on warm cream; reusable region, rows and columns"
+    },
+    "native_color_families": {
+      "wall": [
+        "#7299c1",
+        "#8daed0",
+        "#779ec5",
+        "#98b5d0"
+      ],
+      "rose": [
+        "#8c405e",
+        "#a65a78",
+        "#b77189",
+        "#79374f"
+      ],
+      "leaf": [
+        "#435745",
+        "#5f7454",
+        "#344735"
+      ],
+      "wood": [
+        "#211713",
+        "#34231c",
+        "#483025",
+        "#291e19"
+      ],
+      "floor": [
+        "#62422c",
+        "#785336",
+        "#553b27",
+        "#88613f"
+      ],
+      "fur": [
+        "#f3f0e5",
+        "#deded5",
+        "#e9e8df",
+        "#fff9ec"
+      ],
+      "furshade": [
+        "#afbaba",
+        "#c6ceca",
+        "#d5d9d2"
+      ],
+      "ear": [
+        "#58332b",
+        "#784737",
+        "#965e46",
+        "#492a25"
+      ],
+      "black": [
+        "#1b2322",
+        "#292b27",
+        "#121a19"
+      ],
+      "blue": [
+        "#537ca8",
+        "#7197bf",
+        "#99b6d0",
+        "#42668f"
+      ],
+      "cream": [
+        "#f1e9d8",
+        "#ded4c2",
+        "#fff2df"
+      ],
+      "food": [
+        "#81542e",
+        "#a97541",
+        "#bd8f57",
+        "#6c4628"
+      ],
+      "quilt_scroll": [
+        "#607e9e",
+        "#7893af",
+        "#8da5bd",
+        "#526e8b"
+      ]
+    },
+    "ground": "#9cb8d2"
+  },
+  "capabilities": {
+    "brush": "curved loaded bristles with directional relief",
+    "patterns": [
+      "rose_wallpaper",
+      "quilt_scroll"
+    ],
+    "fur": "form-directed short loaded strokes",
+    "external_reference_required": false
+  },
+  "quality_status": "preview candidate",
+  "typography": {
+    "embedding": {
+      "grain": 7,
+      "mottle": 9,
+      "stroke_length": 8,
+      "edge_softness": 0.14,
+      "coverage": 0.97,
+      "core_native_factor": 0.5,
+      "substrate_strength": 0.2
+    }
+  }
+}

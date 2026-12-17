@@ -1,0 +1,338 @@
+{
+  "id": "catherinecordasco",
+  "backend": "native_extension",
+  "state_model": "ordered_canvas",
+  "stroke_mode": "native",
+  "pressure": "unsupported",
+  "native_scale": 1,
+  "operations": [
+    "stroke",
+    "fill",
+    "ellipse"
+  ],
+  "option_keys": {
+    "stroke": [
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "brush",
+      "coverage",
+      "alpha",
+      "dry",
+      "softness",
+      "texture",
+      "material",
+      "edge_softness"
+    ],
+    "fill": [
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "brush",
+      "coverage",
+      "alpha",
+      "dry",
+      "softness",
+      "texture",
+      "material",
+      "edge_softness",
+      "lettering"
+    ],
+    "ellipse": [
+      "angle",
+      "length",
+      "width",
+      "opacity",
+      "brush",
+      "coverage",
+      "alpha",
+      "dry",
+      "softness",
+      "texture",
+      "material",
+      "edge_softness",
+      "lettering"
+    ]
+  },
+  "defaults": {},
+  "surfaces": [],
+  "aliases": {
+    "paper": "ground",
+    "ink": "ink",
+    "primary": "sky_light",
+    "secondary": "blue_deep",
+    "accent": "ice_warm"
+  },
+  "capabilities": {
+    "brush": "original_media implementation_primitives",
+    "color": "native_palette_families",
+    "edge": "native_brush_owned",
+    "form_language": "broken_oil"
+  },
+  "native_style": {
+    "version": "catherinecordasco-0.3-continuous-forms",
+    "palette": {
+      "ground": [
+        237,
+        225,
+        179
+      ],
+      "sky": [
+        91,
+        132,
+        214
+      ],
+      "sky_light": [
+        119,
+        159,
+        231
+      ],
+      "blue": [
+        59,
+        79,
+        182
+      ],
+      "blue_deep": [
+        32,
+        56,
+        138
+      ],
+      "blue_light": [
+        83,
+        111,
+        209
+      ],
+      "yellow": [
+        246,
+        218,
+        34
+      ],
+      "yellow_light": [
+        255,
+        237,
+        89
+      ],
+      "yellow_dark": [
+        191,
+        159,
+        31
+      ],
+      "green": [
+        72,
+        114,
+        44
+      ],
+      "leaf_light": [
+        105,
+        155,
+        103
+      ],
+      "leaf_dark": [
+        41,
+        86,
+        56
+      ],
+      "cream": [
+        246,
+        239,
+        209
+      ],
+      "white": [
+        254,
+        249,
+        226
+      ],
+      "linen_shadow": [
+        185,
+        185,
+        155
+      ],
+      "red": [
+        183,
+        49,
+        23
+      ],
+      "red_light": [
+        216,
+        76,
+        24
+      ],
+      "orange": [
+        237,
+        104,
+        21
+      ],
+      "orange_light": [
+        252,
+        155,
+        41
+      ],
+      "orange_dark": [
+        184,
+        64,
+        20
+      ],
+      "glass": [
+        169,
+        201,
+        187
+      ],
+      "ink": [
+        41,
+        66,
+        91
+      ],
+      "sky_lilac": [
+        121,
+        134,
+        202
+      ],
+      "blue_violet": [
+        73,
+        66,
+        169
+      ],
+      "yellow_ochre": [
+        214,
+        177,
+        37
+      ],
+      "yellow_lime": [
+        220,
+        218,
+        55
+      ],
+      "lemon_pith": [
+        250,
+        238,
+        163
+      ],
+      "amber_glass": [
+        233,
+        166,
+        94
+      ],
+      "ice_shadow": [
+        120,
+        156,
+        171
+      ],
+      "ice_warm": [
+        251,
+        199,
+        132
+      ],
+      "flower_coral": [
+        233,
+        105,
+        102
+      ],
+      "flower_pink": [
+        235,
+        155,
+        180
+      ],
+      "flower_rose": [
+        181,
+        65,
+        109
+      ],
+      "flower_lilac": [
+        173,
+        149,
+        209
+      ],
+      "cart_teal": [
+        49,
+        132,
+        129
+      ],
+      "gull_gray": [
+        155,
+        169,
+        177
+      ],
+      "gull_light": [
+        205,
+        214,
+        213
+      ]
+    },
+    "families": {
+      "sky": [
+        "sky",
+        "sky_light",
+        "sky_lilac"
+      ],
+      "blue": [
+        "blue_deep",
+        "blue",
+        "blue_violet",
+        "blue_light"
+      ],
+      "yellow": [
+        "yellow_ochre",
+        "yellow",
+        "yellow_light",
+        "yellow_lime"
+      ],
+      "green": [
+        "green",
+        "leaf_light",
+        "leaf_dark"
+      ],
+      "orange": [
+        "orange",
+        "orange_light",
+        "orange_dark"
+      ],
+      "cream": [
+        "cream",
+        "white",
+        "linen_shadow"
+      ],
+      "red": [
+        "red",
+        "red_light"
+      ],
+      "glass": [
+        "glass",
+        "white",
+        "sky_light"
+      ]
+    },
+    "brush_length": 42,
+    "brush_width": 16,
+    "fonts": {
+      "display": "BRUSHSCI.TTF",
+      "italic": "segoepr.ttf",
+      "sans": "arialbd.ttf"
+    },
+    "dependencies": [
+      "Pillow",
+      "numpy"
+    ],
+    "notes": "\u4e0d\u900f\u660e\u5bbd\u7b14\u53e0\u8272\u53ca\u65ad\u7eed\u7b14\u6bdb\uff1b\u65e0\u5168\u56fe\u566a\u58f0\u6216\u6570\u7801\u53d1\u5149\u3002\u65b0\u9898\u6750\u51e0\u4f55\u7559\u5728\u4e8c\u521b.py\u3002"
+  },
+  "quality_status": "native_migration_candidate; visual fidelity requires review",
+  "implementation": "catherinecordasco",
+  "pigment_format": "rgb",
+  "typography": {
+    "options": {
+      "lettering": true
+    },
+    "minimum_height_pixels": 18,
+    "description": "Dense short loaded-brush marks following local glyph stroke width",
+    "embedding": {
+      "grain": 7,
+      "mottle": 9,
+      "stroke_length": 12,
+      "edge_softness": 0.12,
+      "coverage": 0.98,
+      "core_native_factor": 0.5,
+      "substrate_strength": 0.2
+    }
+  }
+}

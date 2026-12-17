@@ -1,0 +1,170 @@
+{
+  "schema": "artstyle.appearance-policy.v1",
+  "groups": {
+    "sky": [
+      "sky",
+      "sky_shimmer"
+    ],
+    "water": [
+      "sea",
+      "water_flecks"
+    ],
+    "vegetation": [
+      "foreground_stone",
+      "lamp_green"
+    ],
+    "ground": [
+      "foreground_stone",
+      "iron",
+      "roof"
+    ],
+    "architecture": [
+      "wall",
+      "roof",
+      "foreground_stone",
+      "sky_shimmer"
+    ],
+    "character": [
+      "glint",
+      "sky_shimmer"
+    ],
+    "cloth": [
+      "lamp_red",
+      "shore_flecks",
+      "sea"
+    ],
+    "metal": [
+      "foreground_iron",
+      "iron",
+      "sky_shimmer",
+      "glint"
+    ],
+    "food": [
+      "shore_flecks",
+      "lamp_red"
+    ],
+    "glass": [
+      "water_flecks",
+      "sea",
+      "glint"
+    ],
+    "graphic": [
+      "foreground_iron",
+      "glint"
+    ],
+    "light": [
+      "gold",
+      "lamp_red",
+      "lamp_green",
+      "moon_core"
+    ]
+  },
+  "default_group": "architecture",
+  "highlight_strength": 0.16,
+  "specular_strength": 0.32,
+  "objects": {
+    "octopus": [
+      "lamp_red",
+      "shore_flecks"
+    ],
+    "crab": [
+      "lamp_red",
+      "shore_flecks"
+    ],
+    "grapes": [
+      "sea"
+    ]
+  },
+  "object_material_colors": {
+    "pelican": {
+      "keratin": [
+        "beak_gold"
+      ]
+    }
+  },
+  "part_roles": {
+    "outline": "contour",
+    "rim": "highlight",
+    "inner": "shadow",
+    "crease": "shadow",
+    "mouthline": "contour",
+    "pouchfold": "shadow"
+  },
+  "water_marks": {
+    "wave_density": 4800,
+    "glint_density": 3000
+  },
+  "light_colors": {
+    "moon": [
+      "moon_core"
+    ],
+    "sun": [
+      "gold"
+    ],
+    "lamp": [
+      "gold",
+      "lamp_red",
+      "lamp_green"
+    ],
+    "window": [
+      "gold",
+      "lamp_red",
+      "lamp_green",
+      "moon_core"
+    ]
+  },
+  "light_variants": {
+    "window": [
+      "gold",
+      "lamp_red",
+      "gold",
+      "lamp_green",
+      "gold",
+      "moon_core"
+    ]
+  },
+  "selection": {
+    "mode": "semantic_group",
+    "semantic_penalty": 0.0,
+    "lightness_weight": 0.85,
+    "chroma_weight": 1.0,
+    "hue_weight": 1.0,
+    "native_name_first": true,
+    "surfaces": {
+      "character": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "cloth": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "food": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "graphic": {
+        "mode": "semantic_group"
+      },
+      "light": {
+        "mode": "semantic_group"
+      }
+    },
+    "roles": {
+      "contour": {
+        "mode": "semantic_group"
+      },
+      "eye": {
+        "mode": "semantic_group"
+      },
+      "text": {
+        "mode": "semantic_group"
+      }
+    },
+    "tonal_limits": {
+      "shadow": {
+        "max_quantile": 0.4
+      },
+      "contour": {
+        "max_quantile": 0.4
+      },
+      "eye": {
+        "max_quantile": 0.4
+      },
+      "highlight": {
+        "min_quantile": 0.6
+      }
+    }
+  }
+}

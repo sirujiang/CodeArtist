@@ -1,0 +1,39 @@
+{
+  "version": "garo-0.2-showa-japanese-print",
+  "palette": {
+    "blue": [
+      15,
+      173,
+      231
+    ],
+    "red": [
+      247,
+      46,
+      24
+    ],
+    "yellow": [
+      255,
+      241,
+      16
+    ],
+    "white": [
+      248,
+      245,
+      226
+    ],
+    "black": [
+      18,
+      27,
+      26
+    ]
+  },
+  "outline_width": 5,
+  "wobble": 1.6,
+  "registration_offset": [
+    2,
+    -1
+  ],
+  "texture_strength": 5,
+  "typography": "warped individual Japanese glyphs with vertical columns",
+  "print_finish": "patchy pigment, soft 650px scan, fine scratches and edge wear"
+}

@@ -1,0 +1,191 @@
+{
+  "schema": "artstyle.appearance-policy.v1",
+  "groups": {
+    "sky": [
+      "wall",
+      "blue"
+    ],
+    "water": [
+      "blue",
+      "quilt_scroll",
+      "black"
+    ],
+    "vegetation": [
+      "leaf",
+      "wood"
+    ],
+    "ground": [
+      "floor",
+      "wood"
+    ],
+    "architecture": [
+      "wall",
+      "blue",
+      "cream",
+      "floor",
+      "wood",
+      "rose"
+    ],
+    "character": [
+      "fur",
+      "furshade",
+      "cream"
+    ],
+    "cloth": [
+      "rose",
+      "blue",
+      "cream",
+      "quilt_scroll"
+    ],
+    "metal": [
+      "black",
+      "furshade",
+      "blue",
+      "cream"
+    ],
+    "food": [
+      "food",
+      "rose",
+      "cream"
+    ],
+    "glass": [
+      "furshade",
+      "cream",
+      "wall"
+    ],
+    "graphic": [
+      "black",
+      "cream",
+      "fur"
+    ],
+    "light": [
+      "cream",
+      "fur"
+    ]
+  },
+  "default_group": "architecture",
+  "highlight_strength": 0.12,
+  "specular_strength": 0.22,
+  "objects": {
+    "octopus": [
+      "rose",
+      "blue",
+      "cream",
+      "quilt_scroll"
+    ],
+    "crab": [
+      "rose",
+      "blue",
+      "cream",
+      "quilt_scroll"
+    ],
+    "grapes": [
+      "rose",
+      "blue"
+    ],
+    "wall": [
+      "wall",
+      "blue"
+    ],
+    "tablecloth": [
+      "cream",
+      "furshade"
+    ]
+  },
+  "part_roles": {
+    "outline": "contour",
+    "rim": "highlight",
+    "inner": "shadow",
+    "crease": "shadow"
+  },
+  "surface_patterns": [
+    {
+      "objects": [
+        "wall",
+        "shed_wall"
+      ],
+      "parts": [
+        "base",
+        "body",
+        "wall"
+      ],
+      "decoration": "reference_wall_flowers",
+      "opacity": 0.45
+    },
+    {
+      "objects": [
+        "tablecloth",
+        "apron"
+      ],
+      "parts": [
+        "base",
+        "body",
+        "cloth"
+      ],
+      "decoration": "tablecloth_scroll",
+      "opacity": 0.65
+    },
+    {
+      "objects": [
+        "pitcher",
+        "vase",
+        "pot"
+      ],
+      "parts": [
+        "base",
+        "body",
+        "pitcher",
+        "vase",
+        "pot"
+      ],
+      "decoration": "tablecloth_scroll",
+      "opacity": 0.7,
+      "rows": 2,
+      "cols": 2
+    }
+  ],
+  "selection": {
+    "mode": "semantic_group",
+    "semantic_penalty": 0.0,
+    "lightness_weight": 0.85,
+    "chroma_weight": 1.0,
+    "hue_weight": 1.0,
+    "native_name_first": true,
+    "surfaces": {
+      "character": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "cloth": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "food": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "graphic": {
+        "mode": "semantic_group"
+      },
+      "light": {
+        "mode": "semantic_group"
+      }
+    },
+    "roles": {
+      "contour": {
+        "mode": "semantic_group"
+      },
+      "eye": {
+        "mode": "semantic_group"
+      },
+      "text": {
+        "mode": "semantic_group"
+      }
+    },
+    "tonal_limits": {
+      "shadow": {
+        "max_quantile": 0.4
+      },
+      "contour": {
+        "max_quantile": 0.4
+      },
+      "eye": {
+        "max_quantile": 0.4
+      },
+      "highlight": {
+        "min_quantile": 0.6
+      }
+    }
+  }
+}

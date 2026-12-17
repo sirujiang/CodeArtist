@@ -1,0 +1,209 @@
+{
+  "version": "moonlit-sea-1.7-foreground-depth",
+  "samples": {
+    "sky": [
+      "#48506e",
+      "#525e7b",
+      "#363e5d",
+      "#8589a3",
+      "#717a96",
+      "#6a6e8c",
+      "#626784",
+      "#8992aa",
+      "#8290a7",
+      "#7a7f9b",
+      "#7a859f",
+      "#7e849f",
+      "#6b7692",
+      "#727491",
+      "#a2afc1",
+      "#797a97",
+      "#8e9eb2",
+      "#9aa2b7",
+      "#74819b",
+      "#5e617e",
+      "#626f8b",
+      "#9094ac",
+      "#84839d",
+      "#bec9d4"
+    ],
+    "water": [
+      "#5a687f",
+      "#314056",
+      "#44566e",
+      "#3d5369",
+      "#495971",
+      "#506579",
+      "#616983",
+      "#243549",
+      "#4e5b74",
+      "#31475e",
+      "#686b86",
+      "#565d76",
+      "#647586",
+      "#7b8495",
+      "#404c63",
+      "#706e88",
+      "#78788e",
+      "#364a62",
+      "#95a3ad",
+      "#adc3c6",
+      "#d4e4e3",
+      "#394b63",
+      "#677f8c",
+      "#7c969f"
+    ],
+    "moonpath": [
+      "#39495c",
+      "#798190",
+      "#5c6d7e",
+      "#3e5365",
+      "#4d5d71",
+      "#2d3b4c",
+      "#5d657a",
+      "#47556a",
+      "#506275",
+      "#90acaf",
+      "#686e82",
+      "#677c88",
+      "#7b939b",
+      "#8b979f",
+      "#657584",
+      "#a8b3b7",
+      "#e6efed",
+      "#b4c4c5",
+      "#dce3e1",
+      "#bdd0cf",
+      "#4e576b",
+      "#516977",
+      "#c7dedc",
+      "#6a878e"
+    ]
+  },
+  "palette": {
+    "sky": [
+      "#34465e",
+      "#4a5374",
+      "#66658a",
+      "#85809c",
+      "#566e85",
+      "#8b879d"
+    ],
+    "sea": [
+      "#163c50",
+      "#244b61",
+      "#375c72",
+      "#4d6481",
+      "#6b718d",
+      "#827b94",
+      "#3d737c"
+    ],
+    "glint": [
+      "#91c8c7",
+      "#b3ded4",
+      "#d8e9dd",
+      "#f0f2dc",
+      "#e6eee0",
+      "#63b1b4"
+    ],
+    "lamp_red": [
+      "#b94045",
+      "#db5950",
+      "#f59272"
+    ],
+    "lamp_green": [
+      "#328e79",
+      "#54b39a",
+      "#a2dac0"
+    ],
+    "water_flecks": [
+      "#eff3df",
+      "#d5ece4",
+      "#a6e1c8",
+      "#70c6b5",
+      "#83bfd5",
+      "#b7daea"
+    ],
+    "shore_flecks": [
+      "#f6db8d",
+      "#efbd5b",
+      "#e89a46",
+      "#d86539",
+      "#c8403e",
+      "#f0c17c"
+    ],
+    "sky_shimmer": [
+      "#8faebf",
+      "#a8c5cb",
+      "#b6d6d1",
+      "#d5e1d7",
+      "#ecebdc",
+      "#91c1c2"
+    ],
+    "foreground_iron": [
+      "#0d1823",
+      "#101e28",
+      "#142630",
+      "#1b3038",
+      "#22343e"
+    ],
+    "foreground_stone": [
+      "#101f29",
+      "#162832",
+      "#20343c",
+      "#293b43"
+    ],
+    "beak_gold": [
+      "#f6db8d",
+      "#efbd5b"
+    ],
+    "wall": [
+      "#293b53",
+      "#354762",
+      "#47536c",
+      "#4e536d",
+      "#59617a",
+      "#5d5666",
+      "#3a4058"
+    ],
+    "roof": [
+      "#283248",
+      "#363c53",
+      "#45445c",
+      "#55546c"
+    ],
+    "iron": [
+      "#152e38",
+      "#263c46",
+      "#384b57",
+      "#4b5b65"
+    ],
+    "gold": [
+      "#b98946",
+      "#dfb468",
+      "#f2d99b"
+    ],
+    "warm_reflection": [
+      "#c89352",
+      "#e7ba6b",
+      "#8e725f",
+      "#f0d49b"
+    ],
+    "moon_core": [
+      "#d7e3d8",
+      "#e6eada",
+      "#f4f2df"
+    ]
+  },
+  "brush_notes": "Architecture uses overlapping irregular loaded dabs with bristle ridges and broken contours instead of repeated horizontal texture. Warm window reflections are sparse.",
+  "cloud_notes": "Directional oil dabs over multi-scale cloud density, silver edges near moon, three restrained scattering scales and translucent moon-crossing wisp.",
+  "detail_flecks": {
+    "water_count": 640,
+    "shore_count": 120
+  },
+  "sky_shimmer": {
+    "count": 6500,
+    "edge_threshold": 0.18,
+    "moon_bias": 0.7
+  }
+}

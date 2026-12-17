@@ -1,0 +1,143 @@
+{
+  "schema": "artstyle.appearance-policy.v1",
+  "groups": {
+    "sky": [
+      "sky",
+      "sky_light",
+      "sky_deep"
+    ],
+    "water": [
+      "water_mid",
+      "night_indigo",
+      "water_glint"
+    ],
+    "vegetation": [
+      "tree",
+      "evergreen",
+      "foliage_lit",
+      "pine_deep"
+    ],
+    "ground": [
+      "cobble_dark",
+      "stone_warm",
+      "shadow",
+      "rib_light"
+    ],
+    "architecture": [
+      "shadow",
+      "rib",
+      "red_shade",
+      "brick_warm",
+      "rib_light",
+      "plaster_cream",
+      "window"
+    ],
+    "character": [
+      "light_core",
+      "ivory_warm",
+      "feather_cool"
+    ],
+    "cloth": [
+      "red",
+      "berry_deep",
+      "red_rose",
+      "red_copper",
+      "plum_soft"
+    ],
+    "metal": [
+      "night_indigo",
+      "cobble_dark",
+      "feather_cool",
+      "ivory_warm"
+    ],
+    "food": [
+      "lemon_glow",
+      "gold_light",
+      "warm_amber",
+      "peach_warm",
+      "red_copper"
+    ],
+    "glass": [
+      "snow",
+      "water_glint",
+      "sky_light",
+      "light_core"
+    ],
+    "graphic": [
+      "night_indigo",
+      "light_core",
+      "ivory_warm"
+    ],
+    "light": [
+      "gold_light",
+      "light_core",
+      "warm_amber"
+    ]
+  },
+  "default_group": "architecture",
+  "highlight_strength": 0.36,
+  "specular_strength": 0.52,
+  "objects": {
+    "octopus": [
+      "red",
+      "berry_deep",
+      "red_lit",
+      "red_rose"
+    ],
+    "crab": [
+      "red",
+      "berry_deep",
+      "red_lit",
+      "red_rose"
+    ],
+    "grapes": [
+      "plum_soft",
+      "berry_deep",
+      "shadow"
+    ]
+  },
+  "selection": {
+    "mode": "semantic_group",
+    "semantic_penalty": 0.0,
+    "lightness_weight": 0.85,
+    "chroma_weight": 1.0,
+    "hue_weight": 1.0,
+    "native_name_first": true,
+    "surfaces": {
+      "character": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "cloth": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "food": {"mode": "adaptive_palette", "semantic_penalty": 12.0},
+      "graphic": {
+        "mode": "semantic_group"
+      },
+      "light": {
+        "mode": "semantic_group"
+      }
+    },
+    "roles": {
+      "contour": {
+        "mode": "semantic_group"
+      },
+      "eye": {
+        "mode": "semantic_group"
+      },
+      "text": {
+        "mode": "semantic_group"
+      }
+    },
+    "tonal_limits": {
+      "shadow": {
+        "max_quantile": 0.4
+      },
+      "contour": {
+        "max_quantile": 0.4
+      },
+      "eye": {
+        "max_quantile": 0.4
+      },
+      "highlight": {
+        "min_quantile": 0.6
+      }
+    }
+  }
+}
