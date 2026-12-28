@@ -15,6 +15,11 @@
 
 CodeArtist turns a painting style into reusable Python code. The scene defines **what moves and where**. The renderer chooses **colors, brushstrokes and texture**. Different coding agents can use the same style without access to the original painting.
 
+## News
+
+- **2026-12-28** · [CodeArtist Research](#scientific-illustration) adds 200 shapes, 8 styles and 3 agent skills for drawing from text, redrawing references and creating new styles.
+- **2026-12-17** · We released **CodeArtist** with 2 agent skills and a bilingual [gallery of 24 styles](#style-gallery).
+
 ## Start with your agent
 
 Open this repository in a coding agent that can run Python. Pick a task and copy either prompt.
@@ -68,6 +73,114 @@ python -m artstyle create scene.py --style starry_night --output out/art.png
 Only run trusted scene scripts. Rendering runs locally without an API key.
 
 </details>
+
+## Scientific Illustration
+
+<p align="center"><a href="https://sirujiang.github.io/CodeArtist/science.html"><img src="CodeArtist-website/assets/research-cover.webp" alt="A colored pencil rocket between a ringed planet and a satellite" width="60%"></a></p>
+
+Open the [research branch](https://github.com/sirujiang/CodeArtist/tree/research/) in your coding agent. Ask it to read [AGENTS.md](https://github.com/sirujiang/CodeArtist/blob/research/AGENTS.md) and set up CodeArtist Research. Pick a task and copy either prompt.
+
+### 1. Draw from text · 文字绘图
+
+[codeartist-research-draw](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-draw/SKILL.md) · [200 shapes × 8 styles](https://sirujiang.github.io/CodeArtist/science.html)
+
+```text
+Use codeartist-research-draw to draw an animal cell and a satellite
+in Misty Pencil. Save each as a separate PNG.
+```
+
+```text
+用 codeartist-research-draw 画一个动物细胞和一颗人造卫星，
+用雾感彩铅，分别保存为 PNG。
+```
+
+#### Selected examples
+
+| Style | Cell | Satellite | Robot | Fox | DNA | Rocket | Globe | Idea |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Playful Cartoon | <img src="CodeArtist-website/assets/science/sunday/cell.webp" alt="cell in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/satellite.webp" alt="satellite in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/robot.webp" alt="robot in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/fox.webp" alt="fox in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/dna.webp" alt="dna in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/rocket.webp" alt="rocket in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/globe.webp" alt="globe in Playful Cartoon" width="90"> | <img src="CodeArtist-website/assets/science/sunday/brain_bulb.webp" alt="brain_bulb in Playful Cartoon" width="90"> |
+| Burgundy Ink | <img src="CodeArtist-website/assets/science/muji/cell.webp" alt="cell in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/satellite.webp" alt="satellite in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/robot.webp" alt="robot in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/fox.webp" alt="fox in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/dna.webp" alt="dna in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/rocket.webp" alt="rocket in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/globe.webp" alt="globe in Burgundy Ink" width="90"> | <img src="CodeArtist-website/assets/science/muji/brain_bulb.webp" alt="brain_bulb in Burgundy Ink" width="90"> |
+| Monochrome Print | <img src="CodeArtist-website/assets/science/tonal/cell.webp" alt="cell in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/satellite.webp" alt="satellite in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/robot.webp" alt="robot in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/fox.webp" alt="fox in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/dna.webp" alt="dna in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/rocket.webp" alt="rocket in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/globe.webp" alt="globe in Monochrome Print" width="90"> | <img src="CodeArtist-website/assets/science/tonal/brain_bulb.webp" alt="brain_bulb in Monochrome Print" width="90"> |
+| Bold Pencil | <img src="CodeArtist-website/assets/science/pencil/cell.webp" alt="cell in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/satellite.webp" alt="satellite in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/robot.webp" alt="robot in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/fox.webp" alt="fox in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/dna.webp" alt="dna in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/rocket.webp" alt="rocket in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/globe.webp" alt="globe in Bold Pencil" width="90"> | <img src="CodeArtist-website/assets/science/pencil/brain_bulb.webp" alt="brain_bulb in Bold Pencil" width="90"> |
+| Misty Pencil | <img src="CodeArtist-website/assets/science/linen/cell.webp" alt="cell in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/satellite.webp" alt="satellite in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/robot.webp" alt="robot in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/fox.webp" alt="fox in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/dna.webp" alt="dna in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/rocket.webp" alt="rocket in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/globe.webp" alt="globe in Misty Pencil" width="90"> | <img src="CodeArtist-website/assets/science/linen/brain_bulb.webp" alt="brain_bulb in Misty Pencil" width="90"> |
+| Oil Pastel | <img src="CodeArtist-website/assets/science/crayon/cell.webp" alt="cell in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/satellite.webp" alt="satellite in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/robot.webp" alt="robot in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/fox.webp" alt="fox in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/dna.webp" alt="dna in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/rocket.webp" alt="rocket in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/globe.webp" alt="globe in Oil Pastel" width="90"> | <img src="CodeArtist-website/assets/science/crayon/brain_bulb.webp" alt="brain_bulb in Oil Pastel" width="90"> |
+| Grainy Watercolor | <img src="CodeArtist-website/assets/science/wash/cell.webp" alt="cell in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/satellite.webp" alt="satellite in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/robot.webp" alt="robot in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/fox.webp" alt="fox in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/dna.webp" alt="dna in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/rocket.webp" alt="rocket in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/globe.webp" alt="globe in Grainy Watercolor" width="90"> | <img src="CodeArtist-website/assets/science/wash/brain_bulb.webp" alt="brain_bulb in Grainy Watercolor" width="90"> |
+| Liquid Glass | <img src="CodeArtist-website/assets/science/liquid/cell.webp" alt="cell in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/satellite.webp" alt="satellite in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/robot.webp" alt="robot in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/fox.webp" alt="fox in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/dna.webp" alt="dna in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/rocket.webp" alt="rocket in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/globe.webp" alt="globe in Liquid Glass" width="90"> | <img src="CodeArtist-website/assets/science/liquid/brain_bulb.webp" alt="brain_bulb in Liquid Glass" width="90"> |
+
+#### Change the palette · 更改配色
+
+Monochrome Print uses one hue at a time. Each row takes its hue from a classic Office accent color.
+
+```text
+Use codeartist-research-draw with Monochrome Print for satchel,
+planet, reader_bot, plant_cell, penguin and blueprint. Use hues 215, 0, 80, 265,
+192 and 26. Save a separate folder for each hue.
+```
+
+```text
+用 codeartist-research-draw 的单色套印画书包、行星、读书机器人、
+植物细胞、企鹅和蓝图。主色相依次用 215、0、80、265、192、26 度，
+每种颜色单独存一个文件夹。
+```
+
+| Office | Satchel | Planet | Reader Bot | Plant Cell | Penguin | Blueprint |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Blue | <img src="assets/research/blue-satchel.webp" alt="Blue satchel" width="124"> | <img src="assets/research/blue-planet.webp" alt="Blue planet" width="124"> | <img src="assets/research/blue-reader_bot.webp" alt="Blue reader bot" width="124"> | <img src="assets/research/blue-plant_cell.webp" alt="Blue plant cell" width="124"> | <img src="assets/research/blue-penguin.webp" alt="Blue penguin" width="124"> | <img src="assets/research/blue-blueprint.webp" alt="Blue blueprint" width="124"> |
+| Red | <img src="assets/research/red-satchel.webp" alt="Red satchel" width="124"> | <img src="assets/research/red-planet.webp" alt="Red planet" width="124"> | <img src="assets/research/red-reader_bot.webp" alt="Red reader bot" width="124"> | <img src="assets/research/red-plant_cell.webp" alt="Red plant cell" width="124"> | <img src="assets/research/red-penguin.webp" alt="Red penguin" width="124"> | <img src="assets/research/red-blueprint.webp" alt="Red blueprint" width="124"> |
+| Green | <img src="assets/research/green-satchel.webp" alt="Green satchel" width="124"> | <img src="assets/research/green-planet.webp" alt="Green planet" width="124"> | <img src="assets/research/green-reader_bot.webp" alt="Green reader bot" width="124"> | <img src="assets/research/green-plant_cell.webp" alt="Green plant cell" width="124"> | <img src="assets/research/green-penguin.webp" alt="Green penguin" width="124"> | <img src="assets/research/green-blueprint.webp" alt="Green blueprint" width="124"> |
+| Purple | <img src="assets/research/purple-satchel.webp" alt="Purple satchel" width="124"> | <img src="assets/research/purple-planet.webp" alt="Purple planet" width="124"> | <img src="assets/research/purple-reader_bot.webp" alt="Purple reader bot" width="124"> | <img src="assets/research/purple-plant_cell.webp" alt="Purple plant cell" width="124"> | <img src="assets/research/purple-penguin.webp" alt="Purple penguin" width="124"> | <img src="assets/research/purple-blueprint.webp" alt="Purple blueprint" width="124"> |
+| Aqua | <img src="assets/research/aqua-satchel.webp" alt="Aqua satchel" width="124"> | <img src="assets/research/aqua-planet.webp" alt="Aqua planet" width="124"> | <img src="assets/research/aqua-reader_bot.webp" alt="Aqua reader bot" width="124"> | <img src="assets/research/aqua-plant_cell.webp" alt="Aqua plant cell" width="124"> | <img src="assets/research/aqua-penguin.webp" alt="Aqua penguin" width="124"> | <img src="assets/research/aqua-blueprint.webp" alt="Aqua blueprint" width="124"> |
+| Orange | <img src="assets/research/orange-satchel.webp" alt="Orange satchel" width="124"> | <img src="assets/research/orange-planet.webp" alt="Orange planet" width="124"> | <img src="assets/research/orange-reader_bot.webp" alt="Orange reader bot" width="124"> | <img src="assets/research/orange-plant_cell.webp" alt="Orange plant cell" width="124"> | <img src="assets/research/orange-penguin.webp" alt="Orange penguin" width="124"> | <img src="assets/research/orange-blueprint.webp" alt="Orange blueprint" width="124"> |
+
+### 2. Redraw from a reference · 素材重绘
+
+[codeartist-research-redraw](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-redraw/SKILL.md) · Attach the image you want to redraw.
+
+```text
+Use codeartist-research-redraw to redraw the dog at the easel.
+Keep the brush touching the canvas and the palette in the other paw.
+Save the editable Python drawing and render it in all eight styles.
+```
+
+```text
+用 codeartist-research-redraw 重绘这只画画的小狗。保留画笔接触画布、
+另一只爪子托着调色盘的姿势。保存可编辑的 Python 造型，用八种画风分别出图。
+```
+
+| Reference | Playful Cartoon | Burgundy Ink |
+| :---: | :---: | :---: |
+| <img src="assets/research/original.png" alt="Original" width="300"> | <img src="assets/research/sunday.png" alt="Playful Cartoon" width="300"> | <img src="assets/research/muji.png" alt="Burgundy Ink" width="300"> |
+
+| Monochrome Print | Bold Pencil | Misty Pencil |
+| :---: | :---: | :---: |
+| <img src="assets/research/tonal.png" alt="Monochrome Print" width="300"> | <img src="assets/research/pencil.png" alt="Bold Pencil" width="300"> | <img src="assets/research/linen.png" alt="Misty Pencil" width="300"> |
+
+| Oil Pastel | Grainy Watercolor | Liquid Glass |
+| :---: | :---: | :---: |
+| <img src="assets/research/crayon.png" alt="Oil Pastel" width="300"> | <img src="assets/research/wash.png" alt="Grainy Watercolor" width="300"> | <img src="assets/research/liquid.png" alt="Liquid Glass" width="300"> |
+
+[The Little Painter](https://github.com/sirujiang/CodeArtist/blob/research/research/examples/studio/artist.py) · One drawing, eight renderings.
+
+### 3. Create a style · 创建新画风
+
+[codeartist-research-style](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-style/SKILL.md) · Attach a style reference you have permission to use.
+
+```text
+Use codeartist-research-style to study the deep blues, warm lamplight
+and short diagonal strokes in this painting. Create a reusable style
+called Blue Hour. Draw a planet, a telescope and a satellite on white.
+Save each icon separately along with the style code and palette.
+```
+
+```text
+用 codeartist-research-style 学习这幅画里的深蓝阴影、暖黄灯光和斜向短笔触，
+做成可复用的“暮蓝灯影”画风。用它画行星、望远镜和卫星三个白底小图标，
+分别保存，附上画风代码和色板。
+```
+
+| Style reference | Planet | Telescope | Satellite |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/research/blue-hour.jpg" alt="Lamplight at dusk" width="215"> | <img src="assets/research/blue-hour-planet.png" alt="Planet" width="215"> | <img src="assets/research/blue-hour-telescope.png" alt="Telescope" width="215"> | <img src="assets/research/blue-hour-satellite.png" alt="Satellite" width="215"> |
 
 ## Style gallery
 

@@ -32,3 +32,10 @@ dist/
 *.whl
 .DS_Store
 Thumbs.db
+
+# Scientific illustration examples
+!/CodeArtist-website/assets/science/*/*.webp
+!/assets/research/*.webp
+!/assets/research/*.png
+!/assets/research/blue-hour.jpg
+!/CodeArtist-website/assets/research-cover.webp

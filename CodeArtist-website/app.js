@@ -49,8 +49,21 @@ if(page==='home'){
        <button class="button" id="play-short">Watch the film</button>
      </div>
    </section>`;
- main.innerHTML=`<section class="brand-cover" aria-label="CodeArtist"><h1 class="sr-only">CodeArtist — Executable Programs as Transferable Art</h1>${img('assets/codeartist-cover.png','CodeArtist — pelican artwork, woven fabric and painterly textures','',false)}<div class="brand-cover-actions"><a class="button" href="series.html">Discover the collections</a></div></section>${spotlight}<section class="collection-intro"><p class="eyebrow">THE WORLD OF CODEARTIST</p><h2>A shared imagination.<br>A world of expressions.</h2><p>Artistic styles written as programs, carried across scenes.<br>Discover the films, from the first frame to the last.</p></section>${cards()}<section class="feature">${img(series[1].cover,'A pelican riding through a painted still life','feature-art')}<div class="feature-copy"><p class="eyebrow">CAN CODE CARRY ARTISTIC STYLE?</p><h2>Executable Programs<br>as Transferable Art</h2><p>CodeArtist represents artistic styles as reusable, transferable, and improvable programs, separating palette, brushwork, and texture from scene content and motion.</p><a class="button solid" href="https://arxiv.org/abs/2611.38908" target="_blank" rel="noopener">Read the paper</a></div></section>`;
- const section = document.querySelector('.spotlight');
+ const research = `
+   <section class="spotlight" id="research" aria-labelledby="research-title">
+     <a class="research-poster" href="science.html" aria-label="Explore scientific illustrations">
+       ${img('assets/research-cover.webp','A colored pencil rocket climbs above the mountains between a ringed planet and a satellite.')}
+     </a>
+     <div class="short-copy">
+       <p class="eyebrow">Research &nbsp; / &nbsp; CodeArtist</p>
+       <h2 id="research-title">Scientific Illustration</h2>
+       <p>From a single cell to a satellite, see the same shapes in pencil, ink and watercolor.</p>
+       <p class="research-count">200 Shapes × 8 Styles</p>
+       <a class="button" href="science.html">Explore the gallery</a>
+     </div>
+   </section>`;
+ main.innerHTML=`<section class="brand-cover" aria-label="CodeArtist"><h1 class="sr-only">CodeArtist — Executable Programs as Transferable Art</h1>${img('assets/codeartist-cover.png','CodeArtist — pelican artwork, woven fabric and painterly textures','',false)}<div class="brand-cover-actions"><a class="button" href="series.html">Discover the collections</a></div></section>${research}<section class="collection-intro"><p class="eyebrow">THE WORLD OF CODEARTIST</p><h2>A shared imagination.<br>A world of expressions.</h2><p>Artistic styles written as programs, carried across scenes.<br>Discover the films, from the first frame to the last.</p></section>${spotlight}${cards()}<section class="feature">${img(series[1].cover,'A pelican riding through a painted still life','feature-art')}<div class="feature-copy"><p class="eyebrow">CAN CODE CARRY ARTISTIC STYLE?</p><h2>Executable Programs<br>as Transferable Art</h2><p>CodeArtist represents artistic styles as reusable, transferable, and improvable programs, separating palette, brushwork, and texture from scene content and motion.</p><a class="button solid" href="https://arxiv.org/abs/2611.38908" target="_blank" rel="noopener">Read the paper</a></div></section>`;
+ const section = document.querySelector('#the-lantern');
  let selected=versions[0];
  const switches=section.querySelectorAll('.versions button');
  switches.forEach((button,i)=>button.addEventListener('click',()=>{

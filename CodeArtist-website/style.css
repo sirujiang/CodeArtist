@@ -26,3 +26,12 @@
 .versions button[aria-pressed=true]{color:#ffda9c;border-color:currentColor}
 .versions button:hover{color:white}
 @media(max-width:1280px){.versions{gap:12px}.versions button{font-size:12px}.short-copy{padding:26px}}
+
+/* Research series */
+.research-poster{display:block;align-self:stretch;overflow:hidden;aspect-ratio:auto;min-height:0}
+.research-poster img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .7s}
+.research-poster:hover img{transform:scale(1.025)}
+.research-count{color:#ffda9c;font-size:14px;letter-spacing:.6px;margin:22px 0}
+@media(max-width:1050px){.research-poster img{height:auto}}
+#the-lantern{margin:0 4% 50px}
+@media(max-width:600px){#the-lantern{margin:0 6% 45px}}
