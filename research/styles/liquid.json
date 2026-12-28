@@ -1,0 +1,16 @@
+{
+  "apple": {
+    "colors": "0088ff 5cb8ff 1e6ef4 007eae 00c0e8 6dd9ff 00c3d0 00c8b3 008575 34c759 6155f5 a7aaff cb30e0 ff2d55 ff8ac4 ff6165 ff383c ff8d28 ffa056 ffcc00 fede43 ac7f5e 956d51 dba679",
+    "strength": 0.76,
+    "opacity": 0.72,
+    "light": 1,
+    "edge": 1,
+    "refraction": 1,
+    "blur": 1,
+    "caustic": 1,
+    "shadow": 1
+  },
+  "brush": {
+    "scale": 0.68
+  }
+}

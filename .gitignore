@@ -33,6 +33,11 @@ dist/
 .DS_Store
 Thumbs.db
 
+# Research documentation and editable examples
+!/research/examples/relay.svg
+!/skills/codeartist-research-*/references/
+!/skills/codeartist-research-*/references/*.md
+
 # Scientific illustration examples
 !/CodeArtist-website/assets/science/*/*.webp
 !/assets/research/*.webp

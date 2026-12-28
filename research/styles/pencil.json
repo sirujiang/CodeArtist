@@ -1,0 +1,110 @@
+{
+  "background": "ffffff",
+  "leads": {
+    "azure": [
+      "85d5f2",
+      "328bea",
+      "143d85"
+    ],
+    "lagoon": [
+      "a5e9ea",
+      "42bcd3",
+      "206cbe"
+    ],
+    "ultra": [
+      "538ad1",
+      "194693",
+      "0a214b"
+    ],
+    "navy": [
+      "3563a1",
+      "112958",
+      "11142d"
+    ],
+    "carbon": [
+      "674333",
+      "2a1c1a",
+      "1c1420"
+    ],
+    "tobacco": [
+      "d2782d",
+      "803614",
+      "481b1a"
+    ],
+    "tangerine": [
+      "ffdb65",
+      "ff8a16",
+      "ca380c"
+    ],
+    "honey": [
+      "fff094",
+      "ffbc08",
+      "e3710b"
+    ],
+    "vermilion": [
+      "ff8a31",
+      "ed3018",
+      "901128"
+    ],
+    "coral": [
+      "ffbf98",
+      "ff7351",
+      "cd3624"
+    ],
+    "olive": [
+      "e5ed65",
+      "9baa28",
+      "35432b"
+    ],
+    "fir": [
+      "99b452",
+      "3c592b",
+      "192d24"
+    ],
+    "china": [
+      "ffffff",
+      "fffef8",
+      "899cbc"
+    ],
+    "reserve": [
+      "ffffff",
+      "ffffff",
+      "ffffff"
+    ],
+    "shadow": [
+      "e4e9f3",
+      "adbbd2",
+      "506aa4"
+    ],
+    "sienna": [
+      "ffaf4e",
+      "dc581c",
+      "85221a"
+    ]
+  },
+  "roles": {
+    "base": "azure",
+    "shade": "navy",
+    "secondary": "ultra",
+    "ink": "carbon",
+    "glint": "reserve",
+    "cream": "china",
+    "patch": "tobacco",
+    "accent": "vermilion",
+    "gold": "honey",
+    "leaf": "fir",
+    "water": "lagoon",
+    "skin": "coral",
+    "blush": "coral"
+  },
+  "pencil": {
+    "diameter": 6.2,
+    "grain": 1.08,
+    "wander": 1.19,
+    "pressure": 1.0,
+    "spacing": 1.06,
+    "rim": 1.7,
+    "gap": 4.8,
+    "shadow": 0.88
+  }
+}

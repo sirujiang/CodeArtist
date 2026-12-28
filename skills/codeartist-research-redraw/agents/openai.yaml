@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodeArtist Research · 有图重绘"
+  short_description: "按素材重建姿态、道具和遮挡，用同一份可编辑原稿切换多种画风"
+  default_prompt: "用 $codeartist-research-redraw 照这张素材重画主体，保留姿势和配件，交付贴纸与可编辑原稿。"

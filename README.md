@@ -78,11 +78,11 @@ Only run trusted scene scripts. Rendering runs locally without an API key.
 
 <p align="center"><a href="https://sirujiang.github.io/CodeArtist/science.html"><img src="CodeArtist-website/assets/research-cover.webp" alt="A colored pencil rocket between a ringed planet and a satellite" width="60%"></a></p>
 
-Open the [research branch](https://github.com/sirujiang/CodeArtist/tree/research/) in your coding agent. Ask it to read [AGENTS.md](https://github.com/sirujiang/CodeArtist/blob/research/AGENTS.md) and set up CodeArtist Research. Pick a task and copy either prompt.
+Open the [research branch](https://github.com/sirujiang/CodeArtist/tree/research/) in your coding agent. Ask it to read [AGENTS.md](AGENTS.md) and set up CodeArtist Research. Pick a task and copy either prompt.
 
 ### 1. Draw from text · 文字绘图
 
-[codeartist-research-draw](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-draw/SKILL.md) · [200 shapes × 8 styles](https://sirujiang.github.io/CodeArtist/science.html)
+[codeartist-research-draw](skills/codeartist-research-draw/SKILL.md) · [200 shapes × 8 styles](https://sirujiang.github.io/CodeArtist/science.html)
 
 ```text
 Use codeartist-research-draw to draw an animal cell and a satellite
@@ -134,7 +134,7 @@ planet, reader_bot, plant_cell, penguin and blueprint. Use hues 215, 0, 80, 265,
 
 ### 2. Redraw from a reference · 素材重绘
 
-[codeartist-research-redraw](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-redraw/SKILL.md) · Attach the image you want to redraw.
+[codeartist-research-redraw](skills/codeartist-research-redraw/SKILL.md) · Attach the image you want to redraw.
 
 ```text
 Use codeartist-research-redraw to redraw the dog at the easel.
@@ -159,11 +159,11 @@ Save the editable Python drawing and render it in all eight styles.
 | :---: | :---: | :---: |
 | <img src="assets/research/crayon.png" alt="Oil Pastel" width="300"> | <img src="assets/research/wash.png" alt="Grainy Watercolor" width="300"> | <img src="assets/research/liquid.png" alt="Liquid Glass" width="300"> |
 
-[The Little Painter](https://github.com/sirujiang/CodeArtist/blob/research/research/examples/studio/artist.py) · One drawing, eight renderings.
+[The Little Painter](research/examples/studio/artist.py) · One drawing, eight renderings.
 
 ### 3. Create a style · 创建新画风
 
-[codeartist-research-style](https://github.com/sirujiang/CodeArtist/blob/research/skills/codeartist-research-style/SKILL.md) · Attach a style reference you have permission to use.
+[codeartist-research-style](skills/codeartist-research-style/SKILL.md) · Attach a style reference you have permission to use.
 
 ```text
 Use codeartist-research-style to study the deep blues, warm lamplight

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="470" viewBox="0 0 1560 470" role="img" aria-labelledby="title description">
+  <title id="title">Planetary imaging workflow</title>
+  <desc id="description">A rover captures images, a satellite relays the signal, a ground station receives it and a computer processes the data.</desc>
+  <rect width="1560" height="470" fill="white"/>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" fill="#16283e" text-anchor="middle">
+    <g id="capture" transform="translate(210 0)">
+      <image x="-142" y="30" width="284" height="284" xlink:href="{{rover}}"/>
+      <text y="372" font-size="34" font-weight="600">{{label0}}</text>
+      <text y="414" font-size="25" fill="#516782">{{detail0}}</text>
+    </g>
+    <g id="relay" transform="translate(590 0)">
+      <image x="-142" y="30" width="284" height="284" xlink:href="{{satellite}}"/>
+      <text y="372" font-size="34" font-weight="600">{{label1}}</text>
+      <text y="414" font-size="25" fill="#516782">{{detail1}}</text>
+    </g>
+    <g id="receive" transform="translate(970 0)">
+      <image x="-142" y="30" width="284" height="284" xlink:href="{{station}}"/>
+      <text y="372" font-size="34" font-weight="600">{{label2}}</text>
+      <text y="414" font-size="25" fill="#516782">{{detail2}}</text>
+    </g>
+    <g id="analyse" transform="translate(1350 0)">
+      <image x="-142" y="30" width="284" height="284" xlink:href="{{laptop}}"/>
+      <text y="372" font-size="34" font-weight="600">{{label3}}</text>
+      <text y="414" font-size="25" fill="#516782">{{detail3}}</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#557592" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M359 180h82m-16-15 16 15-16 15"/>
+    <path d="M739 180h82m-16-15 16 15-16 15"/>
+    <path d="M1119 180h82m-16-15 16 15-16 15"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "background": "ffffff",
+  "palette": {
+    "navy": "162e55",
+    "sea": "236a9c",
+    "surf": "6bc8c7",
+    "foam": "c3e9e7",
+    "ivory": "fff7e6",
+    "sun": "ffbb49",
+    "coral": "f26b47"
+  },
+  "roles": {
+    "ink": "navy", "shade": "navy", "patch": "navy",
+    "secondary": "sea", "base": "surf", "cream": "ivory",
+    "water": "foam", "glint": "ivory", "leaf": "surf",
+    "skin": "ivory", "gold": "sun", "accent": "coral", "blush": "coral"
+  },
+  "brush": {
+    "outline": 5.2,
+    "spacing": 8.5,
+    "dot_radius": 1.92,
+    "shade_width": 0.13,
+    "grain": 3
+  }
+}

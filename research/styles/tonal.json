@@ -1,0 +1,73 @@
+{
+  "hue": 30,
+  "palette": {
+    "ink": "864313",
+    "umber": "ab5919",
+    "copper": "c36a1e",
+    "peel": "e67f21",
+    "orange": "f59234",
+    "apricot": "f9a348",
+    "honey": "efbd75",
+    "straw": "f6e4a6",
+    "peach": "fce8cd",
+    "paper": "fffaf1"
+  },
+  "roles": {
+    "base": [
+      "orange",
+      "copper",
+      "apricot",
+      "umber",
+      "honey"
+    ],
+    "secondary": [
+      "copper",
+      "apricot",
+      "umber",
+      "straw"
+    ],
+    "shade": [
+      "umber",
+      "ink",
+      "copper"
+    ],
+    "patch": [
+      "umber",
+      "ink",
+      "straw"
+    ],
+    "ink": [
+      "ink",
+      "paper"
+    ],
+    "skin": [
+      "apricot",
+      "honey"
+    ],
+    "water": [
+      "honey",
+      "peach"
+    ],
+    "gold": [
+      "apricot",
+      "straw",
+      "paper"
+    ],
+    "blush": [
+      "honey",
+      "peach",
+      "copper"
+    ],
+    "leaf": [
+      "ink",
+      "paper"
+    ]
+  },
+  "print": {
+    "grain": 0.046,
+    "wear": 0.061,
+    "wander": 1.36,
+    "engraving": 0.74,
+    "pressure": 0.14
+  }
+}

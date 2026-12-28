@@ -1,0 +1,31 @@
+{
+  "paper": "f8f0da",
+  "pigments": {
+    "persimmon": ["8d281a", "ca663a", "e9a77c"],
+    "coral": ["902f22", "c87d60", "efb79e"],
+    "madder": ["5e1714", "a33124", "d87555"],
+    "saffron": ["ae651f", "eece65", "ffe59a"],
+    "ochre": ["743912", "b47635", "e1b77a"],
+    "leaf": ["263b0d", "7a8b38", "b7bc62"],
+    "moss": ["1f300e", "415725", "889147"],
+    "plum": ["51203d", "8e5372", "ba89a4"],
+    "lilac": ["7d395f", "ba89a4", "ead7ca"],
+    "silver": ["626255", "c8c7b9", "e0ddca"],
+    "slate": ["303632", "636e63", "a8aca0"],
+    "ivory": ["b8966a", "eedcce", "fff6de"],
+    "sepia": ["281710", "472619", "825232"],
+    "cream": ["dfc79f", "fff4d9", "fffbed"]
+  },
+  "alternates": {"accent": ["ochre", "madder", "moss", "saffron"], "symbol": ["sepia", "cream"]},
+  "sets": {
+    "warm":    {"base":"persimmon", "secondary":"ochre", "shade":"madder", "patch":"sepia", "accent":"moss"},
+    "herbal":  {"base":"leaf", "secondary":"ochre", "shade":"moss", "patch":"moss", "accent":"madder"},
+    "mineral": {"base":"silver", "secondary":"ochre", "shade":"slate", "patch":"slate", "accent":"madder"},
+    "berry":   {"base":"lilac", "secondary":"saffron", "shade":"plum", "patch":"plum", "accent":"madder"}
+  },
+  "roles": {
+    "cream":"ivory","glint":"cream","ink":"sepia","gold":"saffron","blush":"coral",
+    "skin":"coral","leaf":"leaf","water":"silver"
+  },
+  "brush": {"grain": 0.105, "bloom": 0.24, "pool": 0.74, "wander": 1.35, "bleed": 1.04, "glaze": 0.37}
+}

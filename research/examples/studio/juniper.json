@@ -1,0 +1,17 @@
+{
+  "background": "fffefa",
+  "ink": "483831",
+  "brush": {
+    "grain": 2.6,
+    "bloom": 2.1,
+    "pressure": 0.11,
+    "light": 6.4,
+    "tooth": 0.13
+  },
+  "tints": {
+    "beret": "38756a", "blue": "36635a", "navy": "244841", "shadow": "203837",
+    "paint": "bd6b46", "sky": "f3bf84", "mist": "f6dbb4", "azure": "a75b40",
+    "lilac": "99b592", "oak": "e9b673", "cedar": "c28a59", "brass": "dcb586",
+    "fur": "705247", "tuft": "a17355", "slate": "503f39", "deep": "3f312e"
+  }
+}

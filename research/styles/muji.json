@@ -1,0 +1,13 @@
+{
+  "ink": "#7d0b1a",
+  "grain": 0.049,
+  "pressure": 1.08,
+  "tooth": 1.36,
+  "wander": 1.32,
+  "brush": {
+    "outline": 8.7,
+    "detail": 4.1,
+    "stroke": 1.1,
+    "minimum": 4.3
+  }
+}

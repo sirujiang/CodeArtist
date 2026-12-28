@@ -1,0 +1,14 @@
+{
+  "background": "ffffff",
+  "palette": {
+    "navy": "041536", "sea": "123d82", "surf": "2164a9",
+    "foam": "87bfda", "ivory": "c8e1e9", "sun": "ffbb55", "coral": "ee863d"
+  },
+  "roles": {
+    "ink": "navy", "shade": "navy", "patch": "navy",
+    "secondary": "sea", "base": "surf", "cream": "ivory",
+    "water": "foam", "glint": "ivory", "leaf": "sea",
+    "skin": "foam", "gold": "sun", "accent": "coral", "blush": "coral"
+  },
+  "brush": {"grain": 24, "glow": 14}
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+out/
+.ruff_cache/
+.venv/
+
+# Local research and release housekeeping
+/_cleanup/
+/research/
+/.pytest_cache/
+/build/
+/dist/
+*.egg-info/
+.DS_Store
+Thumbs.db

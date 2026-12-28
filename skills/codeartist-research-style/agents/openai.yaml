@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodeArtist Research · 开发画风"
+  short_description: "从一张或多张参考图提炼色调、笔触和边缘处理，直接用目标造型验证"
+  default_prompt: "用 $codeartist-research-style 学习这组参考图的画法，做成一个能复用的 CodeArtist Research 新画风。"

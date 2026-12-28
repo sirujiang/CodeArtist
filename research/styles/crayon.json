@@ -1,0 +1,41 @@
+{
+  "background": "ffffff",
+  "brush": {"tooth": 1.0, "drag": 1.0, "wobble": 1.0, "rim": 8.8, "retrace": 0.84},
+  "roles": {
+    "cream": "milk", "glint": "ivory", "ink": "ink", "blush": "peach",
+    "accent": "poppy", "gold": "lemon", "leaf": "grass", "skin": "bisque",
+    "water": "pool", "shade": "ocean", "patch": "charcoal"
+  },
+  "sticks": {
+    "charcoal":["a29c99", "29272d", "39353b", "15141b"],
+    "carbon": ["716769", "211e24", "15151b", "0f1016"],
+    "pewter": ["fff8ed", "b4b6c5", "83869e", "494968"],
+    "chalk":  ["fffefa", "f9f6ef", "c1b9b5", "443d48"],
+    "rose":   ["ffede1", "ffaaa0", "f08275", "bc4c52"],
+    "walnut": ["e5ae77", "764435", "633835", "40232d"],
+    "sky":    ["fff7d9", "78c2f3", "378de0", "1856a3"],
+    "denim":  ["aecbec", "385ba1", "294889", "1b305c"],
+    "iris":   ["ddc9eb", "64528f", "523f80", "35295e"],
+    "mist":   ["fffceb", "cde8f8", "77bce4", "2466a2"],
+    "mint":   ["f6f4d2", "b1d9be", "169e9f", "006aa8"],
+    "pool":   ["e5f8ce", "54c8c3", "008dad", "0067a8"],
+    "ocean":  ["8ddfcd", "007fa8", "0068a0", "114588"],
+    "sage":   ["fff6ce", "80d6a5", "39ad83", "107862"],
+    "olive":  ["fff7bf", "bdce63", "88aa37", "487223"],
+    "grass":  ["f7f9b2", "9ed52a", "28a43b", "007c56"],
+    "fern":   ["c8f091", "46b553", "008f64", "006875"],
+    "lemon":  ["fffaaf", "ffe813", "ffb211", "ee670c"],
+    "mango":  ["fff6ae", "ffb53b", "ff8117", "da380f"],
+    "peach":  ["fff1bf", "ff9640", "fb7824", "d33513"],
+    "poppy":  ["ffd18d", "ff6140", "f62218", "bd1529"],
+    "berry":  ["ffc5a6", "ef776a", "d73250", "983058"],
+    "plum":   ["ffebd2", "ce89ad", "a65a93", "674276"],
+    "toffee": ["ffdf83", "da8137", "b44a1c", "873035"],
+    "bisque": ["fff1b6", "ffc589", "f9913e", "ba4427"],
+    "milk":   ["fffce3", "fff3c4", "8fcbb4", "087a98"],
+    "vanilla":["fffce3", "fff3c4", "ffb545", "db5f16"],
+    "ivory":  ["fffff2", "fffdd7", "fff3ac", "ffe842"],
+    "ink":    ["61c9c0", "0068a3", "005d9a", "0e4989"],
+    "night":  ["4c98aa", "19366f", "172d65", "1d2658"]
+  }
+}

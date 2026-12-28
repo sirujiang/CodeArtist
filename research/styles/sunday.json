@@ -1,0 +1,22 @@
+{
+  "background": "ffffff",
+  "palette": {
+    "ink": "201617", "paper": "fffefa", "cream": "fff0d6",
+    "scarlet": "e52421", "rose": "ea6788", "sun": "ffda17",
+    "orange": "f59736", "sky": "a2d7ef", "blue": "428abd",
+    "petal": "f69a8d", "leaf": "598638"
+  },
+  "roles": {
+    "base": "paper", "secondary": "sun", "cream": "paper",
+    "shade": "ink", "patch": "ink", "glint": "paper",
+    "ink": "ink", "accent": "scarlet", "gold": "sun",
+    "skin": "cream", "blush": "petal", "water": "sky", "leaf": "leaf"
+  },
+  "pen": {
+    "outer": 5.62, "inner": 3.65, "wander": 2.15,
+    "pressure": 0.32, "dry": 0.82, "taper": 0.64,
+    "softness": 0.57, "rounding": 6.8, "swing": 1.0
+  },
+  "colour": {"grain": 3.0, "bleed": 1.45, "wash": 5.5},
+  "ground": true
+}
